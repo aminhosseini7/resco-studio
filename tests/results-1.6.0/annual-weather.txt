@@ -1,0 +1,9 @@
+PASS 8760/8784 UTC dates, radiation shift, wind sampling
+PASS six malformed data cases rejected
+PASS fixed endpoint and mocked HTTP/JSON/size/offline/stall failure paths
+PASS weather to editable study with provenance and explicit assumptions
+PASS annual independent analytic objective {"hours":8760,"objective":17720,"size":{"columns":17521,"rows":35040,"nonzeros":35040,"integers":0},"seconds":1.916957339}
+PASS annual independent analytic objective {"hours":8784,"objective":17768,"size":{"columns":17569,"rows":35136,"nonzeros":35136,"integers":0},"seconds":0.3734085890000001}
+PASS annual original MILP audited via LP certificate {"hours":8760,"objective":17720,"size":{"columns":52562,"rows":70080,"nonzeros":140159,"integers":8760},"seconds":1.29541777}
+PASS 120-hour nontrivial chronological storage flow and analytical optimum {"objective":223.4567901234568,"certificate":true,"size":{"columns":722,"rows":960,"nonzeros":1859,"integers":120}}
+PASS annual oversize preflight

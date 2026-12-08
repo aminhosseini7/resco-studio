@@ -1,0 +1,10 @@
+{
+  "cases": 2000,
+  "seed": 20261208,
+  "counts": {
+    "infeasible": 860,
+    "optimal": 1140
+  },
+  "errors": [],
+  "seconds": 2.288280652
+}

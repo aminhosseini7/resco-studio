@@ -1,0 +1,12 @@
+PASS projection / inverse across 500 locations and zoom levels
+PASS fit encloses all ordinary points; antimeridian fallback and empty world
+PASS coordinate bounds, nonnumeric values and zoom limits
+PASS antimeridian routes split both directions; exact edge endpoints
+PASS node movement immutable, ID/planar coordinates and unrelated records preserved
+PASS great-circle analytic quarter circumference and dateline distance
+PASS only geographic non-overridden distance changes; measured and planar stay fixed
+PASS route creation explicitly uses cost/capacity; rejects duplicates, invalid endpoints, product, values and missing coordinates
+PASS flow filter by product, period and selected scenario with invalid values excluded
+PASS GeoJSON roundtrip retains moved coordinates and modeled route distances
+PASS actual solver benchmark 260 / gap 0 and positive map flow records
+PASS 11 GIS test groups

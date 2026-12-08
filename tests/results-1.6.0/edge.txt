@@ -1,0 +1,71 @@
+LARGE {"status":"optimal","objective":78000,"size":{"columns":3600,"rows":4200,"nonzeros":9000,"integers":1200},"seconds":0.8767584809999999}
+[
+  {
+    "name": "CSV max rows without newline",
+    "pass": true
+  },
+  {
+    "name": "malformed weighted LP export must reject missing weights",
+    "pass": true
+  },
+  {
+    "name": "prototype-name provenance rejected without crash",
+    "pass": true
+  },
+  {
+    "name": "service requires explicit true",
+    "pass": true
+  },
+  {
+    "name": "nonfinite sparse coefficient rejected before solver",
+    "pass": true
+  },
+  {
+    "name": "nonfinite row activity rejected by audit even free row",
+    "pass": true
+  },
+  {
+    "name": "valid project spreadsheet mapping roundtrip",
+    "pass": true
+  },
+  {
+    "name": "CSV quotes and newlines",
+    "pass": true
+  },
+  {
+    "name": "CSV formula neutralization",
+    "pass": true
+  },
+  {
+    "name": "GeoJSON roundtrip",
+    "pass": true
+  },
+  {
+    "name": "CVaR known discrete example",
+    "pass": true
+  },
+  {
+    "name": "NPV IRR MIRR payback analytical",
+    "pass": true
+  },
+  {
+    "name": "lost shipment cannot satisfy excessive demand",
+    "pass": true
+  },
+  {
+    "name": "shortage penalty analytic",
+    "pass": true
+  },
+  {
+    "name": "budget infeasible",
+    "pass": true
+  },
+  {
+    "name": "wind transfer analytical and capacity restriction",
+    "pass": true
+  },
+  {
+    "name": "large disconnected network 300 independent sites",
+    "pass": true
+  }
+]

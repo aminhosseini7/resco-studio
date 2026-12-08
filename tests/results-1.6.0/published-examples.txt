@@ -1,0 +1,5 @@
+PASS {"name":"AMPL deterministic low/medium (identical source data)","expected":15966984.865,"objective":15966984.865,"gap":0}
+PASS {"name":"AMPL deterministic high","expected":22250711.2,"objective":22250711.2,"gap":0}
+PASS {"name":"AMPL two-stage stochastic","expected":16758018.59625,"objective":16758018.596250001,"gap":0}
+PASS {"name":"PuLP distribution","expected":8600,"objective":8600,"gap":null}
+PASS {"name":"PuLP distribution with documented zero-cost dummy storage demand","expected":8600,"objective":8600,"gap":null}

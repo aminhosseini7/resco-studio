@@ -1,0 +1,23 @@
+benchmark.json optimal 260 0
+biomass.json optimal 36771.30066146419 0
+budgeted.json optimal 260 0
+disruption.json optimal 260 0
+ethanol.json optimal 45027.045293149364 null
+investment.json optimal 205 0
+multistage.json optimal 120 0
+pareto.json optimal 260 0
+saf.json optimal 515469.3871872135 0
+uncertainty.json optimal 260 0
+solar-battery optimal 223.45679012345676 0
+wind-line optimal 100 null
+hydrogen optimal 144 0
+ammonia optimal 361.97062802545076 null
+canberra optimal 1391378.1470847272 0
+budgeted budgeted {} optimal 300 0 null
+uncertainty stochastic {} optimal 200 0 null
+multistage multistage {} optimal 262.5 0 null
+uncertainty robust {} optimal 260 0 null
+pareto pareto {} analysis_complete 80 0 [[300,80],[260,480]]
+uncertainty stochastic {"riskWeight":1} optimal 260 0 null
+disruption scenarios {} analysis_complete 260 0 null
+pareto lexicographic {} analysis_complete 480 0 null

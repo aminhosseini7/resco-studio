@@ -1,0 +1,3 @@
+PASS two products/two periods, analytical inventory loss: 100 kg A at 2 plus 40 kg B at 3 = 320
+PASS 99 kg carryover cannot supply 80 kg after 20% loss
+PASS valid weighted LP exported after normalization

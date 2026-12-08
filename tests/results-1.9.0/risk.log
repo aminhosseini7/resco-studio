@@ -1,0 +1,9 @@
+PASS seeded generation and invalid specs
+PASS empirical VaR/CVaR with fractional tails and rank ties
+PASS 12 fixed-design zero-uncertainty benchmark draws = 260
+Route under test SA
+PASS fixed design outage infeasible vs adaptive redesign feasible
+PASS outage with permitted shortage reports reduced service
+PASS 100 seeded network draws repeated, exact rows; statuses {"optimal":75,"infeasible":25}
+PASS 10,000 financial draws repeated; zero-rate and annuity oracles; negative NPV 4910
+PASS Pareto dominance and relative normalization

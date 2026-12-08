@@ -1,8 +1,12 @@
-# RESCO Studio 1.5.3
+# RESCO Studio 1.9.0 — release candidate
 
-Browser-based research environment for renewable supply-chain design and chronological energy planning. This **private review package** is not a new runtime release, an approved open-source release, a published archive or an accepted paper.
+Browser-based research environment for renewable supply-chain design and chronological energy planning. This private review package is a runtime release candidate, not an approved open-source release, a published archive or an accepted paper.
 
 Live demonstration: [RESCO Studio](https://amin-hosseini.ir/tools/resco/). The demonstration remains separate from this proposed research repository.
+
+## First repository upload
+
+This is a complete standalone repository for a first private upload. No earlier package or patch is needed. Extract all contents into the cloned `resco-studio` repository, including `.github`, and commit/push using GitHub Desktop. See [Persian step-by-step instructions](START-HERE-FA.md). The website repository remains separate; uploading here does not deploy the live demo. The package manifest is a release snapshot and must be updated after intentional file changes.
 
 ## Run locally
 
@@ -12,7 +16,7 @@ For a first test select Facility Location Benchmark: objective 260, relative MIP
 
 ## Reproduce tests
 
-With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). This checks every file in the package manifest and executes reference, edge, analytical, randomized, UI shim, network and service-worker simulation tests. It does not run a real browser, verify a public server, or run the separate CBC/CLP checks. For additional validation see [tests/README.md](tests/README.md). Historical logs are evidence from earlier preparation, not fresh test results.
+With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). This checks every file in the package manifest and executes reference, edge, analytical, randomized, UI shim, network and service-worker simulation tests. It does not run a real browser, verify a public server, or run the separate CBC/CLP checks. For additional validation see [tests/README.md](tests/README.md). Historical results remain version-specific; current results are under tests/results-1.9.0.
 
 ## Research materials
 
@@ -25,3 +29,15 @@ With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). 
 ## Rights and release status
 
 The owner's approval, rights review and author review are pending. [LICENSE-MIT-DRAFT.txt](publication/LICENSE-MIT-DRAFT.txt) is a proposed license, not an active license or permission to distribute. Third-party code retains its upstream notices and licenses in `tools/resco/src*/vendor/`. Example data include synthetic inputs and attributed NASA POWER weather. Check redistribution permissions and all citations before public distribution. The inherited `THIRD_PARTY_NOTICES` references an absent `benchmarks/payload.json`; the current engine manifests and the package checksums are included instead. Do not treat the draft paper as human-verified. See [release checklist](publication/OWNER-REVIEW.md). No new DOI or public repository is asserted.
+
+## 1.6.0
+[Research guide](tools/resco/documentation/RESEARCH-1.6.0.md) · [Persian report](REPORT-1.6.0-FA.md) · [External validation backlog](industrial-validation/SOURCE-REGISTER-1.6.0.md). The optional historical-weather endpoint is intended for non-commercial use; real API and browser verification remain open. No DOI or public release.
+
+## 1.7.0 Data Hub
+[Data Hub guide](tools/resco/documentation/DATA-HUB-1.7.0.md). Adds opt-in World Bank WDI and Open-Meteo elevation clients, portable validated snapshots, explicit local registry, and referenced cost assumptions. ATB/IPCC factors are manually registered; live API/CORS and browser acceptance are pending. See REPORT-1.7.0-FA.md. Historical reports and manuscript remain version-specific.
+
+## 1.8.0 GIS and Network Designer
+[GIS guide](tools/resco/documentation/GIS-1.8.0.md) · [Persian report](REPORT-1.8.0-FA.md). Offline Natural Earth land backdrop, geographic node editor with explicit commit and undo, directed route creation, selected product/period/scenario flow overlay, and opt-in transfer to Data Hub. No turn-by-turn routing. Browser acceptance is pending.
+
+## 1.9.0 Risk Lab
+[Guide](tools/resco/documentation/RISK-LAB-1.9.0.md) — seeded synthetic network Monte Carlo with fixed or adaptive investment, single-route outage, conditional audited cost statistics, independent financial NPV simulation, rank sensitivity, Pareto comparison, and local JSON/Markdown export. No calibrated distributions, no industrial validation, no live browser confirmation.

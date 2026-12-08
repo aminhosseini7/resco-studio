@@ -1,0 +1,4 @@
+PASS corrupted shell rejected; partial cache removed
+PASS complete shell verified and cached: 35 assets
+PASS cache cleanup scoped; unrelated and previous rollback cache preserved
+PASS cached release navigation; unrelated URL and chunk traffic untouched

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, cite the exact version and acknowledge the datasets."
 type: software
 title: "RESCO Studio — Renewable Energy Supply Chain Optimizer"
-version: 1.5.3
+version: 1.9.0
 authors:
   - family-names: Hosseini
     given-names: Amin

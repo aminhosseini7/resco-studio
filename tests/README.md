@@ -17,3 +17,8 @@ python tests/policy_oracle.py tools/resco/datasets local-results/policy.json
 ```
 
 CBC's unconstrained unbounded LP discrepancy is documented; CLP and analytical reasoning identify the correct status. Review each result; matching matrix solves are not a proof of all model formulations. Browser integration requires a separate real browser test; the previous Chromium attempt was blocked. Logs with timings vary by system.
+
+## 1.6.0
+Run `python verify.py` for current portable regression, annual and public teaching examples. The commands above intentionally target 1.5.3 historical independent experiments. See `results-1.6.0` for actual new logs.
+
+Version 1.9.0: `node tests/risk-lab.mjs "$PWD/tools/resco/src-1.9.0"` tests deterministic random draws, empirical tails, rank ties, network risk and outage policy with real HiGHS, simple NPV analytical oracles and Pareto dominance. Results are synthetic. See `tests/results-1.9.0/`.

@@ -1,0 +1,7 @@
+PASS World Bank zero and missing years, fixed endpoint
+PASS eight malformed indicator/query cases rejected
+PASS snapshot roundtrip, tamper rejection
+PASS elevation fixture and bounds
+PASS six network failure and cancellation paths
+PASS cost normalization, mismatched basis rejection, source URL, CO2 record
+PASS cost assumptions and provenance in normalized energy model
