@@ -1,0 +1,8 @@
+PASS overview / release status
+PASS mobile toggle and navigation handler
+PASS example search, empty state and reset
+PASS benchmark and validation dialog
+PASS prepare protocol, progress and cancellation (worker double)
+PASS all workspace pages render
+PASS Persian switch and RTL status
+PASS offline status event

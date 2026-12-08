@@ -1,0 +1,588 @@
+{
+  "scipy": "1.17.0",
+  "count": 58,
+  "matches": 58,
+  "seconds": 0.18712331999995513,
+  "results": [
+    {
+      "id": 1,
+      "label": "benchmark.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 2,
+      "label": "biomass.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 36771.30066146419,
+      "scipy_objective": 36771.30066146419,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 3,
+      "label": "budgeted.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 4,
+      "label": "disruption.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 5,
+      "label": "ethanol.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 45027.045293149364,
+      "scipy_objective": 45027.045293149364,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 6,
+      "label": "investment.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 205,
+      "scipy_objective": 205.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 7,
+      "label": "multistage.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 120,
+      "scipy_objective": 120.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 8,
+      "label": "pareto.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 9,
+      "label": "saf.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 515469.3871872135,
+      "scipy_objective": 515469.3871872135,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 10,
+      "label": "uncertainty.json",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 11,
+      "label": "solar-battery",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 223.45679012345676,
+      "scipy_objective": 223.4567901234568,
+      "absolute_difference": 5.684341886080802e-14,
+      "match": true
+    },
+    {
+      "id": 12,
+      "label": "wind-line",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 100,
+      "scipy_objective": 100.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 13,
+      "label": "hydrogen",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 144,
+      "scipy_objective": 144.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 14,
+      "label": "ammonia",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 361.97062802545076,
+      "scipy_objective": 361.97062802545076,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 15,
+      "label": "canberra",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 1391378.1470847272,
+      "scipy_objective": 1391378.147084727,
+      "absolute_difference": 2.3283064365386963e-10,
+      "match": true
+    },
+    {
+      "id": 16,
+      "label": "budgeted budgeted {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 17,
+      "label": "budgeted budgeted {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 18,
+      "label": "uncertainty stochastic {\"valueMetrics\":true}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 200,
+      "scipy_objective": 200.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 19,
+      "label": "uncertainty stochastic {\"valueMetrics\":true}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 120,
+      "scipy_objective": 120.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 20,
+      "label": "uncertainty stochastic {\"valueMetrics\":true}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 21,
+      "label": "uncertainty stochastic {\"valueMetrics\":true}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 200,
+      "scipy_objective": 200.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 22,
+      "label": "uncertainty stochastic {\"valueMetrics\":true}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 200,
+      "scipy_objective": 200.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 23,
+      "label": "multistage multistage {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 262.5,
+      "scipy_objective": 262.5,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 24,
+      "label": "uncertainty robust {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 259.99999999999994,
+      "absolute_difference": 5.684341886080802e-14,
+      "match": true
+    },
+    {
+      "id": 25,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 26,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 27,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 480,
+      "scipy_objective": 480.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 28,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 29,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 30,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 31,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 32,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 33,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 34,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 35,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 36,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 37,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 38,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 39,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 40,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 41,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 42,
+      "label": "pareto pareto {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 480,
+      "scipy_objective": 480.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 43,
+      "label": "uncertainty stochastic {\"riskWeight\":1}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 259.99999999999994,
+      "absolute_difference": 5.684341886080802e-14,
+      "match": true
+    },
+    {
+      "id": 44,
+      "label": "disruption scenarios {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 45,
+      "label": "disruption scenarios {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 46,
+      "label": "disruption scenarios {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 47,
+      "label": "pareto lexicographic {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 48,
+      "label": "pareto lexicographic {}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 480,
+      "scipy_objective": 480.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 49,
+      "label": "pareto deterministic {\"objective\":\"weighted\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 50,
+      "label": "pareto deterministic {\"objective\":\"weighted\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 80,
+      "scipy_objective": 80.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 51,
+      "label": "pareto deterministic {\"objective\":\"weighted\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 480,
+      "scipy_objective": 480.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 52,
+      "label": "pareto deterministic {\"objective\":\"weighted\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 300,
+      "scipy_objective": 300.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 53,
+      "label": "pareto deterministic {\"objective\":\"weighted\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 0.5000000000000004,
+      "scipy_objective": 0.5,
+      "absolute_difference": 4.440892098500626e-16,
+      "match": true
+    },
+    {
+      "id": 54,
+      "label": "benchmark sensitivity {\"sensitivityRecord\":\"D1\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 260,
+      "scipy_objective": 260.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 55,
+      "label": "benchmark sensitivity {\"sensitivityRecord\":\"D1\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 228,
+      "scipy_objective": 228.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 56,
+      "label": "benchmark sensitivity {\"sensitivityRecord\":\"D1\"}",
+      "wasm_code": 7,
+      "scipy_status": 0,
+      "wasm_objective": 292,
+      "scipy_objective": 292.0,
+      "absolute_difference": 0.0,
+      "match": true
+    },
+    {
+      "id": 57,
+      "label": "impossible",
+      "wasm_code": 8,
+      "scipy_status": 2,
+      "wasm_objective": null,
+      "scipy_objective": null,
+      "absolute_difference": null,
+      "match": true
+    },
+    {
+      "id": 58,
+      "label": "raw unbounded LP",
+      "wasm_code": 10,
+      "scipy_status": 3,
+      "wasm_objective": null,
+      "scipy_objective": null,
+      "absolute_difference": null,
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "demandMultiplier": 0.8,
+    "totalDemandMWh": 5.760000000000004,
+    "objective": 1113102.5176677816,
+    "gap": 0,
+    "capacities": [
+      {
+        "id": "PV",
+        "capacity": 1.1519014704912944,
+        "investment": 748735.9558193414
+      },
+      {
+        "id": "Wind",
+        "capacity": 0,
+        "investment": 0
+      },
+      {
+        "id": "Battery",
+        "capacity": 1.5181940077018343,
+        "investment": 364366.56184844027
+      }
+    ],
+    "audit": true
+  },
+  {
+    "demandMultiplier": 1,
+    "totalDemandMWh": 7.200000000000006,
+    "objective": 1391378.1470847272,
+    "gap": 0,
+    "capacities": [
+      {
+        "id": "PV",
+        "capacity": 1.4398768381141183,
+        "investment": 935919.9447741769
+      },
+      {
+        "id": "Wind",
+        "capacity": 0,
+        "investment": 0
+      },
+      {
+        "id": "Battery",
+        "capacity": 1.8977425096272929,
+        "investment": 455458.20231055026
+      }
+    ],
+    "audit": true
+  },
+  {
+    "demandMultiplier": 1.2,
+    "totalDemandMWh": 8.639999999999995,
+    "objective": 1669653.7765016726,
+    "gap": 0,
+    "capacities": [
+      {
+        "id": "PV",
+        "capacity": 1.727852205736942,
+        "investment": 1123103.9337290123
+      },
+      {
+        "id": "Wind",
+        "capacity": 0,
+        "investment": 0
+      },
+      {
+        "id": "Battery",
+        "capacity": 2.277291011552751,
+        "investment": 546549.8427726603
+      }
+    ],
+    "audit": true
+  }
+]

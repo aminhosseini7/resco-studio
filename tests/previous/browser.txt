@@ -1,0 +1,4 @@
+BROWSER BLOCKED OR FAILED: Error Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:43011/tools/resco/
+Call log:
+  - navigating to "http://127.0.0.1:43011/tools/resco/", waiting until "domcontentloaded"
+

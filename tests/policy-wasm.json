@@ -1,0 +1,26 @@
+{
+  "expected": {
+    "status": "optimal",
+    "objective": 200
+  },
+  "robust": {
+    "status": "optimal",
+    "objective": 260
+  },
+  "cvar": {
+    "status": "optimal",
+    "objective": 260
+  },
+  "static_budget": {
+    "status": "optimal",
+    "objective": 300
+  },
+  "multistage": {
+    "status": "optimal",
+    "objective": 262.5
+  },
+  "shared_multiperiod": {
+    "status": "optimal",
+    "objective": 270
+  }
+}

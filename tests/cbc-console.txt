@@ -1,0 +1,2 @@
+CBC 2.10.12 57 / 58
+Mismatches: [{'id': 58, 'label': 'raw unbounded LP', 'expected': 'unbounded', 'wasm_objective': None, 'absolute_difference': None, 'match': False, 'cbc_status': 'infeasible', 'primary': -1, 'secondary': -1, 'flags': [0, 1, 0], 'seconds': 8.268700003100093e-05}]

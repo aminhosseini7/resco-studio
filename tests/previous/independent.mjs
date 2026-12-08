@@ -1,0 +1,12 @@
+import fs from 'node:fs';import {pathToFileURL} from 'node:url';
+const root=process.argv[2],out=process.argv[3];const b=pathToFileURL(root+'/').href;
+const {loadEngine,analyze,invokeHighs}=await import(b+'optimizer.mjs');const {solveEnergy}=await import(b+'energy-model.mjs');const h=await loadEngine();
+const read=f=>JSON.parse(fs.readFileSync(root+'/../datasets/'+f));
+let label,seq=0;const file=fs.createWriteStream(out);const arr=a=>Array.from(a,x=>Number.isFinite(x)?x:x===Infinity?'inf':'-inf');
+const proxy={version:h.version,constants:h.constants,get memoryBytes(){return h.memoryBytes},createModel(d){const m=h.createModel(d);const id=++seq;const run=m.run.bind(m);m.run=(...a)=>{const v=run(...a);const code=m.getModelStatus();file.write(JSON.stringify({id,label,code,objective:code===7?m.getObjectiveValue():null,c:arr(d.colCost),lo:arr(d.colLower),hi:arr(d.colUpper),rl:arr(d.rowLower),ru:arr(d.rowUpper),starts:arr(d.matrix.starts),indices:arr(d.matrix.indices),values:arr(d.matrix.values),integrality:d.integrality??null,offset:d.offset})+'\n');return v};return m}};
+for(const p of fs.readdirSync(root+'/../datasets').filter(x=>x.endsWith('.json'))){label=p;const r=await analyze(proxy,read(p));console.log(label,r.status,r.objective)}
+for(const p of ['solar-battery','wind-line','hydrogen','ammonia','canberra']){label=p;const r=solveEnergy(proxy,read('energy/'+p+'.json'));console.log(label,r.status,r.objective)}
+for(const [p,mode,opts] of [['budgeted','budgeted',{}],['uncertainty','stochastic',{valueMetrics:true}],['multistage','multistage',{}],['uncertainty','robust',{}],['pareto','pareto',{}],['uncertainty','stochastic',{riskWeight:1}],['disruption','scenarios',{}],['pareto','lexicographic',{}],['pareto','deterministic',{objective:'weighted'}],['benchmark','sensitivity',{sensitivityRecord:'D1'}]]){label=p+' '+mode+' '+JSON.stringify(opts);const r=await analyze(proxy,read(p+'.json'),{mode,...opts});console.log(label,r.status,r.objective)}
+label='impossible';let p=read('benchmark.json');p.demands[0].quantity=201;console.log(label,(await analyze(proxy,p)).status);
+label='raw unbounded LP';console.log(label,invokeHighs(proxy,{numCols:1,numRows:0,colCost:new Float64Array([-1]),colLower:new Float64Array([0]),colUpper:new Float64Array([Infinity]),rowLower:new Float64Array(),rowUpper:new Float64Array(),matrix:{format:'csr',numCols:1,numRows:0,starts:new Int32Array([0]),indices:new Int32Array(),values:new Float64Array()},offset:0}).status);
+await new Promise(r=>file.end(r));console.log('exported',seq,'solver calls');

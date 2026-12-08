@@ -1,0 +1,21 @@
+PASS interruption after 3 chunks; restart reused 3; fetched 39 of 42
+PASS cached full engine: zero network requests
+PASS cached corrupt chunk: only invalid chunk refetched
+PASS approved manual import and offline acquire
+PASS tampered manual WASM rejected, prior valid engine preserved
+PASS import storage failure surfaced
+PASS quota failure: in-memory acquisition succeeds with warning
+PASS corrupt network chunk retried
+PASS inactivity timeout (scaled to 20 ms)
+PASS truncated transfer
+PASS oversized transfer
+PASS complete connection loss
+PASS paced 512-byte stream 50 KiB/s, elapsed 16 ms
+PASS paced 512-byte stream 10 KiB/s, elapsed 52 ms
+PASS paced 512-byte stream 5 KiB/s, elapsed 102 ms
+PASS paced 512-byte stream 2 KiB/s, elapsed 260 ms
+PASS paced 512-byte stream 1 KiB/s, elapsed 504 ms
+PASS paced 512-byte stream 0.5 KiB/s, elapsed 1006 ms
+PASS reassembled engine initialized and solved actual benchmark 260 / gap 0
+PASS schema 1 migration and unsupported schema rejection
+PASS worker protocol version mismatch and actual benchmark (Node shim)

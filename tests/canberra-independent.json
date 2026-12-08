@@ -1,0 +1,86 @@
+[
+  {
+    "factor": 0.8,
+    "variables": 291,
+    "constraints": 337,
+    "wasm_objective": 1113102.5176677816,
+    "cbc_capacity": [
+      1.1519014704912927,
+      0.0,
+      1.5181940077018392
+    ],
+    "absolute_difference": 0.0,
+    "max_capacity_difference": 4.884981308350689e-15,
+    "match": true,
+    "cbc_status": "optimal",
+    "primary": 0,
+    "secondary": 0,
+    "flags": [
+      1,
+      0,
+      0
+    ],
+    "seconds": 0.04184380299921031,
+    "objective": 1113102.5176677816,
+    "native_objective": 1113102.5176677818,
+    "max_primal_violation": 4.440892098500626e-16,
+    "max_integer_violation": 0.0,
+    "primal_ok": true
+  },
+  {
+    "factor": 1,
+    "variables": 291,
+    "constraints": 337,
+    "wasm_objective": 1391378.1470847272,
+    "cbc_capacity": [
+      1.4398768381141158,
+      0.0,
+      1.8977425096272982
+    ],
+    "absolute_difference": 2.3283064365386963e-10,
+    "max_capacity_difference": 5.329070518200751e-15,
+    "match": true,
+    "cbc_status": "optimal",
+    "primary": 0,
+    "secondary": 0,
+    "flags": [
+      1,
+      0,
+      0
+    ],
+    "seconds": 0.027868086000125913,
+    "objective": 1391378.147084727,
+    "native_objective": 1391378.1470847272,
+    "max_primal_violation": 2.220446049250313e-16,
+    "max_integer_violation": 0.0,
+    "primal_ok": true
+  },
+  {
+    "factor": 1.2,
+    "variables": 291,
+    "constraints": 337,
+    "wasm_objective": 1669653.7765016726,
+    "cbc_capacity": [
+      1.7278522057369377,
+      0.0,
+      2.2772910115527623
+    ],
+    "absolute_difference": 2.3283064365386963e-10,
+    "max_capacity_difference": 1.1102230246251565e-14,
+    "match": true,
+    "cbc_status": "optimal",
+    "primary": 0,
+    "secondary": 0,
+    "flags": [
+      1,
+      0,
+      0
+    ],
+    "seconds": 0.022578581999368907,
+    "objective": 1669653.7765016723,
+    "native_objective": 1669653.7765016723,
+    "max_primal_violation": 4.440892098500626e-16,
+    "max_integer_violation": 0.0,
+    "primal_ok": true
+  }
+]

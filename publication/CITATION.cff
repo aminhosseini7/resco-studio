@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the exact version and acknowledge the datasets."
+type: software
+title: "RESCO Studio — Renewable Energy Supply Chain Optimizer"
+version: 1.5.3
+authors:
+  - family-names: Hosseini
+    given-names: Amin
+url: "https://amin-hosseini.ir/tools/resco/about/"
+abstract: "Browser-based LP and MILP for renewable material supply networks, uncertainty, and chronological energy planning."
+keywords:
+  - supply chain network design
+  - renewable energy
+  - mathematical optimization
+  - robust optimization
+  - stochastic programming

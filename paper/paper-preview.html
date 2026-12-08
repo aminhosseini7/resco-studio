@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="dcterms.date" content="2026-12-08" />
+  <title>RESCO Studio ��� draft manuscript (not submitted)</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+      margin-bottom: 0em;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">RESCO Studio: Browser-based optimization of renewable
+supply chains and chronological energy networks</h1>
+<p class="date">8 December 2026</p>
+</header>
+<h1 id="summary">Summary</h1>
+<p>RESCO Studio is a browser-based research environment for constructing
+and solving mathematical models of renewable-resource supply chains and
+energy systems. A researcher can describe sources of raw materials,
+candidate processing facilities, transport routes, products, storage and
+demand through structured tables. The software determines which
+facilities to build, which routes to use, and how materials should move
+across a planning horizon. A separate chronological energy workbench
+represents electricity, hydrogen and ammonia, including renewable
+generation, conversion, transmission and storage. Models are solved
+locally through a WebAssembly build of HiGHS <span class="citation"
+data-cites="highs">(HiGHS contributors, n.d.)</span>. The application
+exposes solution status, objective values, primal validation, and model
+exports. It is designed to support teaching, reproducible methodological
+experiments and early-stage network planning rather than detailed
+industrial design or engineering certification.</p>
+<h1 id="statement-of-need">Statement of need</h1>
+<p>Research in sustainable supply-chain design frequently combines
+location, capacity and operational decisions with environmental
+indicators and uncertainty. Reproducing an optimization experiment can
+require writing a formulation, configuring a solver, translating input
+spreadsheets, and implementing independent solution checks. These steps
+can be barriers in teaching and in collaborative research when
+participants have different programming environments. The motivating
+work by <span class="citation" data-cites="hosseini2025">Hosseini and
+Goli (2025)</span> examines energy-aware agricultural supply-chain
+network design under uncertainty; RESCO Studio is a broader
+implementation environment, not a claimed reproduction of that article’s
+full formulation. It aims to let researchers specify bounded physical
+networks, inspect the implied mathematical model, compare policies under
+alternative assumptions, and exchange self-contained inputs without
+sending project data to a computational service.</p>
+<p>The target users are operations research students, supply-chain
+researchers and energy-system modelers conducting methodological or
+preliminary planning studies. In addition to deterministic linear and
+mixed-integer linear models, the software offers finite-scenario
+two-stage and multistage stochastic models, finite-scenario minimax
+cost, a static budget of unit-cost deviations, expected-cost/CVaR
+trade-offs, and sampled cost–greenhouse-gas trade-offs. These methods
+draw on established optimization concepts <span class="citation"
+data-cites="bertsimas2004 rockafellar2000 mavrotas2009">(Bertsimas and
+Sim 2004; Rockafellar and Uryasev 2000; Mavrotas 2009)</span>, rather
+than introducing new mathematical algorithms. A separate financial
+calculator evaluates user-supplied annual cash flows; its discounting is
+not implicitly applied to every network objective.</p>
+<h1 id="state-of-the-field">State of the field</h1>
+<p>Existing tools address important overlapping problems. PyPSA is an
+established Python environment for power-system and multi-carrier energy
+modeling <span class="citation" data-cites="brown2018">(Brown, H"orsch,
+and Schlachtberger 2018)</span>. OSeMOSYS offers a framework for open
+energy-system planning <span class="citation"
+data-cites="howells2011">(Howells et al. 2011)</span>. Those tools
+provide mature modeling capabilities and are preferable for problems
+that need their specific network representations, extensive workflows or
+energy-system communities. RESCO Studio does not aim to reproduce their
+full capabilities, including detailed electricity power-flow models. Nor
+does it replace a general algebraic modeling language for arbitrary
+optimization research.</p>
+<p>The rationale for this separate application is the combination of
+material supply-chain network construction, explicit scenario-policy
+exploration, a bounded chronological energy model, and direct local
+browser execution using a single table-oriented interface. In
+particular, the browser interface removes the need to install a separate
+programming language and solver for the bundled examples. The
+application favors inspectable inputs and small, reproducible research
+cases over unrestricted extensibility. No claim of computational
+superiority or unique mathematical novelty over the related tools is
+made.</p>
+<h1 id="software-design">Software design</h1>
+<p>The architecture separates data validation, sparse mathematical model
+generation, solver invocation, and solution auditing from presentation.
+The application accepts structured project JSON, supports tabular
+interchange, and can export a linear programming representation. Network
+formulations conserve material by node, product and period; facility
+activation and capacity constraints couple investment and operational
+decisions. The stochastic model shares investment variables between
+scenarios, whereas the multistage formulation imposes equality of
+decisions at nodes with the same observed history. The energy workbench
+represents a distinct chronological planning problem with explicit
+carrier balances, weather-dependent generation limits, storage losses
+and efficiency, and conversion stoichiometry. These models are
+finite-dimensional and use declared assumptions and system
+boundaries.</p>
+<p>HiGHS runs inside a web worker for the browser application, limiting
+interference with interface interactions. Versioned module paths,
+compressed engine chunks, SHA-256 checks and locally stored completed
+chunks support interrupted downloads. An approved local WASM file can
+also be imported. These choices reduce avoidable transfers and preserve
+the same numerical engine; they cannot remove network bandwidth
+constraints or guarantee persistent browser storage. The initial
+acquisition of the application is still necessary. Local execution is a
+design property, not a comprehensive third-party security
+assessment.</p>
+<p>The software reports native termination and, where applicable,
+incumbent and bound information. Independent primal checks reconstruct
+the objective and test bounds, row feasibility and integer deviations.
+Sampled Pareto points are not represented as an exhaustive exact
+frontier. The models use simplified planning-scale energy physics and
+illustrative engineering inputs; they do not establish power-system
+stability, field reliability or bankability.</p>
+<h1 id="research-impact-statement">Research impact statement</h1>
+<p>The accompanying version 1.5.3 validation bundle provides executable
+examples and comparison scripts. A seeded set of 2,000 two-facility
+location instances matched an enumerative oracle, including 860
+infeasible cases. In a new cross-solver study, 56 optimal matrices and
+one infeasible matrix agreed with CBC <span class="citation"
+data-cites="cbc">(COIN-OR contributors, n.d.)</span>; one unconstrained
+unbounded LP received a discrepant CBC interface status and was
+independently confirmed as unbounded using CLP and an analytical
+certificate. The maximum absolute objective difference among the 56
+optimal comparisons was 2.33e-10 in their respective model units. Six
+additional finite-policy calculations independently matched
+expected-cost, robust-cost, CVaR, budgeted-cost, multistage and
+shared-investment results. These tests provide complementary evidence:
+cross-solving a generated matrix checks numerical agreement, while
+separate enumeration checks selected model semantics.</p>
+<p>A second independent formulation reconstructs the supplied 48-hour
+Canberra planning example from its bundled weather CSV and illustrative
+parameters. At 80%, 100% and 120% of base demand, CBC reproduced RESCO’s
+objective and installed solar, wind and battery capacity. Weather
+observations are attributed to NASA POWER <span class="citation"
+data-cites="nasapower">(NASA Langley Research Center, n.d.)</span>; they
+were not independently downloaded during this audit. The demonstration
+does not include measured industrial loads or calibrated capital costs.
+Scripts and input data accompany the report. No independent user
+adoption, published study using this exact software version, full-year
+industrial validation or new browser regression is claimed. The
+immediate scholarly contribution is a set of inspectable workflows and
+evidence that researchers can reproduce and extend.</p>
+<h1 id="ai-usage-disclosure">AI usage disclosure</h1>
+<p>Generative AI assistance was used in implementation, refactoring,
+documentation, test development and manuscript drafting. ChatGPT
+(GPT-6.2) assisted with the present validation and manuscript package;
+the author must confirm the exact tools and versions used in earlier
+stages. Verification in this preparation included executable regression
+tests, numerical cross-checks with CBC and CLP, and analytical oracles.
+Before submission, the human author must personally verify the software,
+test evidence, manuscript, licensing and authorship, and confirm their
+role in primary design decisions. This draft does not assert that the
+required human review has already occurred.</p>
+<h1 id="acknowledgements">Acknowledgements</h1>
+<p>The work uses HiGHS and its JavaScript/WebAssembly wrapper, and the
+independent validation uses COIN-OR CBC and CLP. Weather data are
+attributed to the NASA Langley Research Center Prediction Of Worldwide
+Energy Resources project. Funding, affiliations and contributor
+acknowledgements remain subject to author confirmation. The software
+archive DOI and public release status must be supplied only after actual
+deposit.</p>
+<h1 class="unnumbered" id="references">References</h1>
+<div id="refs" class="references csl-bib-body hanging-indent"
+data-entry-spacing="0" role="list">
+<div id="ref-bertsimas2004" class="csl-entry" role="listitem">
+Bertsimas, Dimitris, and Melvyn Sim. 2004. <span>“The Price of
+Robustness.”</span> <em>Operations Research</em>. <a
+href="https://doi.org/10.1287/opre.1030.0065">https://doi.org/10.1287/opre.1030.0065</a>.
+</div>
+<div id="ref-brown2018" class="csl-entry" role="listitem">
+Brown, Tom, Jonas H"orsch, and David Schlachtberger. 2018.
+<span>“<span>PyPSA</span>: Python for Power System Analysis.”</span>
+<em>Journal of Open Research Software</em> 6: 4. <a
+href="https://doi.org/10.5334/jors.188">https://doi.org/10.5334/jors.188</a>.
+</div>
+<div id="ref-cbc" class="csl-entry" role="listitem">
+COIN-OR contributors. n.d. <span>“<span>Cbc</span> Mixed Integer
+Programming Solver.”</span> <a href="https://github.com/coin-or/Cbc"
+class="uri">https://github.com/coin-or/Cbc</a>.
+</div>
+<div id="ref-highs" class="csl-entry" role="listitem">
+HiGHS contributors. n.d. <span>“<span>HiGHS</span> Optimization
+Software, Version 1.16.0.”</span> <a href="https://highs.dev/"
+class="uri">https://highs.dev/</a>.
+</div>
+<div id="ref-hosseini2025" class="csl-entry" role="listitem">
+Hosseini, Amin, and Alireza Goli. 2025. <span>“Energy-Aware Dual-Channel
+Agricultural Supply Chain Network Design Under Uncertainty.”</span>
+<em>Computers &amp; Industrial Engineering</em>. <a
+href="https://doi.org/10.1016/j.cie.2025.111294">https://doi.org/10.1016/j.cie.2025.111294</a>.
+</div>
+<div id="ref-howells2011" class="csl-entry" role="listitem">
+Howells, Mark, Holger Rogner, Neil Strachan, Charles Heaps, Hillard
+Huntington, Socrates Kypreos, Alison Hughes, et al. 2011.
+<span>“<span>OSeMOSYS</span>: The Open Source Energy Modeling System: An
+Introduction to Its Ethos, Structure and Development.”</span> <em>Energy
+Policy</em> 39: 5850–70. <a
+href="https://doi.org/10.1016/j.enpol.2011.06.033">https://doi.org/10.1016/j.enpol.2011.06.033</a>.
+</div>
+<div id="ref-mavrotas2009" class="csl-entry" role="listitem">
+Mavrotas, George. 2009. <span>“Effective Implementation of the
+Epsilon-Constraint Method in Multi-Objective Mathematical Programming
+Problems.”</span> <em>Applied Mathematics and Computation</em>. <a
+href="https://doi.org/10.1016/j.amc.2009.03.037">https://doi.org/10.1016/j.amc.2009.03.037</a>.
+</div>
+<div id="ref-nasapower" class="csl-entry" role="listitem">
+NASA Langley Research Center. n.d. <span>“Prediction of Worldwide Energy
+Resources (<span>POWER</span>) Project.”</span> <a
+href="https://power.larc.nasa.gov/"
+class="uri">https://power.larc.nasa.gov/</a>.
+</div>
+<div id="ref-rockafellar2000" class="csl-entry" role="listitem">
+Rockafellar, R. Tyrrell, and Stanislav Uryasev. 2000.
+<span>“Optimization of Conditional Value-at-Risk.”</span> <em>Journal of
+Risk</em>. <a
+href="https://doi.org/10.21314/JOR.2000.038">https://doi.org/10.21314/JOR.2000.038</a>.
+</div>
+</div>
+</body>
+</html>

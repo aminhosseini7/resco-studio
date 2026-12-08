@@ -1,0 +1,38 @@
+[
+  {
+    "case": "expected",
+    "enumerated": 200.0,
+    "resco": 200,
+    "match": true
+  },
+  {
+    "case": "robust",
+    "enumerated": 260,
+    "resco": 260,
+    "match": true
+  },
+  {
+    "case": "cvar",
+    "enumerated": 260,
+    "resco": 260,
+    "match": true
+  },
+  {
+    "case": "static_budget",
+    "enumerated": 300,
+    "resco": 300,
+    "match": true
+  },
+  {
+    "case": "multistage",
+    "enumerated": 262.5,
+    "resco": 262.5,
+    "match": true
+  },
+  {
+    "case": "shared_multiperiod",
+    "enumerated": 270.0,
+    "resco": 270,
+    "match": true
+  }
+]
