@@ -53,13 +53,13 @@ Generative AI assistance was used in implementation, refactoring, documentation,
 
 # Acknowledgements
 
-The work uses HiGHS and its JavaScript/WebAssembly wrapper, and the independent validation uses COIN-OR CBC and CLP. Weather data are attributed to the NASA Langley Research Center Prediction Of Worldwide Energy Resources project. Funding, affiliations and contributor acknowledgements remain subject to author confirmation. The software archive DOI and public release status must be supplied only after actual deposit.
+The work uses HiGHS and its JavaScript/WebAssembly wrapper, and the independent validation uses COIN-OR CBC and CLP. Weather data are attributed to the NASA Langley Research Center Prediction Of Worldwide Energy Resources project. Funding, affiliations and contributor acknowledgements remain subject to author confirmation. The v2.0.2 software archive was published in Zenodo on 8 December 2026: https://doi.org/10.5281/zenodo.24982147 [@resco2026].
 
 
 ## Version 2.0.2 validation and limitations
 
 The 2.0 series extends the workflow with annual chronological energy planning, a sourced data register, a geographic network editor, seeded risk studies, and a cross-module research-record export. The 2.0.0 candidate was rechecked against CBC and CLP; the 2.0.2 reliability update preserves the mathematical model and raw WASM engine and initializes from verified bytes. All fifteen portable test groups passed again during preparation of the 2.0.2 publication package. The owner demonstrated the versioned live page: facility location objective 260 CU, biomass objective 36771.300661 USD, and Canberra objective 1391378.147 AUD over 48 hours, each with reported zero relative MIP gap. A separate thirty-scenario synthetic biomass risk study completed with optimal solutions and full service for all samples. An exported research-record digest was independently recomputed with the software verification function. This is observed browser acceptance of selected examples, not an independent comprehensive browser test. Project recovery and full offline execution were not verified, and live data integration and measured industrial validation remain open. All costs and risk assumptions in the examples are illustrative. The record combines separately scoped analyses and does not assert a coupled physical model.
 
-The software archive, copyright approval and human verification of this manuscript are pending; this document is not submitted or accepted.
+The software archive is published; rights review and human verification of this manuscript remain pending. This document is not submitted or accepted.
 
 # References

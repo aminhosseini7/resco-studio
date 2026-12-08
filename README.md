@@ -1,12 +1,16 @@
-# RESCO Studio 2.0.2 — research release candidate — scientific publication preparation
+# RESCO Studio 2.0.2 — published research software
 
-Browser-based research environment for renewable supply-chain design and chronological energy planning. This private review package is a runtime release candidate, not an approved open-source release, a published archive or an accepted paper.
+Browser-based research environment for renewable supply-chain design and chronological energy planning. The v2.0.2 release is archived in Zenodo (8 December 2026). This documentation update does not change the archived release or runtime and does not constitute an accepted paper.
 
 Live demonstration: [RESCO Studio 2.0.2](https://amin-hosseini.ir/tools/resco/launch-2.0.2.html). Selected owner-observed online examples passed; see [online acceptance evidence](publication/ONLINE-ACCEPTANCE-2.0.2.md). The demonstration remains separate from this proposed research repository.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24982147.svg)](https://doi.org/10.5281/zenodo.24982147)
+
+**Exact release:** [10.5281/zenodo.24982147](https://doi.org/10.5281/zenodo.24982147) · **All versions:** [10.5281/zenodo.24982146](https://doi.org/10.5281/zenodo.24982146) · [GitHub release](https://github.com/aminhosseini7/resco-studio/releases/tag/v2.0.2)
+
 ## Update the research repository
 
-This is a complete standalone repository for a private update or first upload. No earlier package or patch is needed. Extract all contents into the cloned `resco-studio` repository, including `.github`, and commit/push using GitHub Desktop. See [Persian step-by-step instructions](START-HERE-FA.md). The website repository remains separate; uploading here does not deploy the live demo. The package manifest is a release snapshot and must be updated after intentional file changes.
+The main branch may contain documentation updates made after the archived tag. Use the tagged release or its DOI for exact reproduction. Extract all contents into the cloned `resco-studio` repository, including `.github`, and commit/push using GitHub Desktop. See [Persian step-by-step instructions](START-HERE-FA.md). The website repository remains separate; uploading here does not deploy the live demo. The package manifest is a release snapshot and must be updated after intentional file changes.
 
 ## Run locally
 
@@ -22,16 +26,16 @@ With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). 
 
 - [Mathematical validation addendum](mathematics/VALIDATION-ADDENDUM-1.5.3.md)
 - [Manuscript draft](paper/paper.md) (not submitted)
-- [Citation metadata](CITATION.cff) (no DOI yet)
+- [Citation metadata](CITATION.cff) (version DOI)
 - [Industrial validation protocol](industrial-validation/PROTOCOL.md) (no industrial validation completed)
 - [Persian release instructions](START-HERE-FA.md)
 
 ## Rights and release status
 
-The owner's approval, rights review and author review are pending. [LICENSE-MIT-DRAFT.txt](publication/LICENSE-MIT-DRAFT.txt) is a proposed license, not an active license or permission to distribute. Third-party code retains its upstream notices and licenses in `tools/resco/src*/vendor/`. Example data include synthetic inputs and attributed NASA POWER weather. Check redistribution permissions and all citations before public distribution. The inherited `THIRD_PARTY_NOTICES` references an absent `benchmarks/payload.json`; the current engine manifests and the package checksums are included instead. Do not treat the draft paper as human-verified. See [release checklist](publication/OWNER-REVIEW.md). No new DOI or public repository is asserted.
+The Zenodo record reports CC BY 4.0. The proposed MIT license for original source code is not activated by this documentation update. Third-party components and data retain their own notices and terms. Human manuscript review remains pending. [LICENSE-MIT-DRAFT.txt](publication/LICENSE-MIT-DRAFT.txt) is a proposed license, not an active license or permission to distribute. Third-party code retains its upstream notices and licenses in `tools/resco/src*/vendor/`. Example data include synthetic inputs and attributed NASA POWER weather. Check redistribution permissions and all citations before public distribution. The inherited `THIRD_PARTY_NOTICES` references an absent `benchmarks/payload.json`; the current engine manifests and the package checksums are included instead. Do not treat the draft paper as human-verified. See [release checklist](publication/OWNER-REVIEW.md). See [publication status and rights](publication/PUBLISHED-STATUS-2.0.2.md).
 
 ## 1.6.0
-[Research guide](tools/resco/documentation/RESEARCH-1.6.0.md) · [Persian report](REPORT-1.6.0-FA.md) · [External validation backlog](industrial-validation/SOURCE-REGISTER-1.6.0.md). The optional historical-weather endpoint is intended for non-commercial use; real API and browser verification remain open. No DOI or public release.
+[Research guide](tools/resco/documentation/RESEARCH-1.6.0.md) · [Persian report](REPORT-1.6.0-FA.md) · [External validation backlog](industrial-validation/SOURCE-REGISTER-1.6.0.md). The optional historical-weather endpoint is intended for non-commercial use; real API and browser verification remain open. Historical version status only.
 
 ## 1.7.0 Data Hub
 [Data Hub guide](tools/resco/documentation/DATA-HUB-1.7.0.md). Adds opt-in World Bank WDI and Open-Meteo elevation clients, portable validated snapshots, explicit local registry, and referenced cost assumptions. ATB/IPCC factors are manually registered; live API/CORS and browser acceptance are pending. See REPORT-1.7.0-FA.md. Historical reports and manuscript remain version-specific.
@@ -43,7 +47,7 @@ The owner's approval, rights review and author review are pending. [LICENSE-MIT-
 [Guide](tools/resco/documentation/RISK-LAB-1.9.0.md) — seeded synthetic network Monte Carlo with fixed or adaptive investment, single-route outage, conditional audited cost statistics, independent financial NPV simulation, rank sensitivity, Pareto comparison, and local JSON/Markdown export. No calibrated distributions, no industrial validation, no live browser confirmation.
 
 ## 2.0.0 — research record and reliability
-See [research record guide](tools/resco/documentation/RESEARCH-2.0.0.md), [historical release report](REPORT-2.0.0-FA.md), and [publication checklist](publication/RELEASE-2.0.0-FA.md). This is an unpublished candidate, not a certified industrial product.
+See [research record guide](tools/resco/documentation/RESEARCH-2.0.0.md), [historical release report](REPORT-2.0.0-FA.md), and [publication checklist](publication/RELEASE-2.0.0-FA.md). This historical candidate is not a certified industrial product.
 
 ## 2.0.1 — worker reliability hotfix
 See [incident report and instructions](REPORT-2.0.1-FA.md). Offline shell installation is explicitly requested in solver controls to avoid competing with the first solve. The verified solver remains available in the same worker after successful preparation; storage failure permits session-only use.
