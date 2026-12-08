@@ -1,4 +1,4 @@
-# RESCO Studio 1.9.0 — release candidate
+# RESCO Studio 2.0.0 — research release candidate
 
 Browser-based research environment for renewable supply-chain design and chronological energy planning. This private review package is a runtime release candidate, not an approved open-source release, a published archive or an accepted paper.
 
@@ -16,7 +16,7 @@ For a first test select Facility Location Benchmark: objective 260, relative MIP
 
 ## Reproduce tests
 
-With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). This checks every file in the package manifest and executes reference, edge, analytical, randomized, UI shim, network and service-worker simulation tests. It does not run a real browser, verify a public server, or run the separate CBC/CLP checks. For additional validation see [tests/README.md](tests/README.md). Historical results remain version-specific; current results are under tests/results-1.9.0.
+With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). This checks every file in the package manifest and executes reference, edge, analytical, randomized, UI shim, network and service-worker simulation tests. It does not run a real browser, verify a public server, or run the separate CBC/CLP checks. For additional validation see [tests/README.md](tests/README.md). Historical results remain version-specific; current results are under tests/results-2.0.0.
 
 ## Research materials
 
@@ -41,3 +41,6 @@ The owner's approval, rights review and author review are pending. [LICENSE-MIT-
 
 ## 1.9.0 Risk Lab
 [Guide](tools/resco/documentation/RISK-LAB-1.9.0.md) — seeded synthetic network Monte Carlo with fixed or adaptive investment, single-route outage, conditional audited cost statistics, independent financial NPV simulation, rank sensitivity, Pareto comparison, and local JSON/Markdown export. No calibrated distributions, no industrial validation, no live browser confirmation.
+
+## 2.0.0 — research record and reliability
+See [research record guide](tools/resco/documentation/RESEARCH-2.0.0.md), [Persian release report](REPORT-2.0.0-FA.md), and [publication checklist](publication/RELEASE-2.0.0-FA.md). This is an unpublished candidate, not a certified industrial product.

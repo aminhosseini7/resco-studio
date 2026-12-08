@@ -1,0 +1,8 @@
+{
+  "clp_version": "1.17.10",
+  "model": "minimize -x, x>=0, no rows",
+  "dual_infeasible": true,
+  "optimal": false,
+  "primal_infeasible": false,
+  "analytic_certificate": "x=t for t>=0, objective -t tends to negative infinity"
+}

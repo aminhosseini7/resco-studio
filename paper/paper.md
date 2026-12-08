@@ -56,3 +56,7 @@ Generative AI assistance was used in implementation, refactoring, documentation,
 The work uses HiGHS and its JavaScript/WebAssembly wrapper, and the independent validation uses COIN-OR CBC and CLP. Weather data are attributed to the NASA Langley Research Center Prediction Of Worldwide Energy Resources project. Funding, affiliations and contributor acknowledgements remain subject to author confirmation. The software archive DOI and public release status must be supplied only after actual deposit.
 
 # References
+
+## Version 2.0 candidate validation note (author review required)
+
+The 2.0.0 candidate preserves the 1.9 mathematical model and HiGHS binaries and adds a cross-module research record with optional input inclusion and digest verification. Thirteen portable test groups passed, including the 2,000 randomized location instances. A renewed CBC comparison matched 57 of 58 solver calls, with the unconstrained unbounded LP independently confirmed by CLP and analysis. The browser and live data requests could not be validated in the execution environment. The research record does not establish a coupled physical model or industrial feasibility. This note and all authorship, affiliation, rights and AI disclosure require author verification before submission.

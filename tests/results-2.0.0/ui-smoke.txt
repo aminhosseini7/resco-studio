@@ -1,0 +1,15 @@
+PASS overview / release status
+PASS mobile toggle and navigation handler
+PASS example search, empty state and reset
+PASS benchmark and validation dialog
+PASS prepare protocol, progress and cancellation (worker double)
+PASS all workspace pages render and Data Hub controls present
+PASS Data Hub fetch, local save, remove, restore and scoped delete (DOM/storage doubles)
+PASS map placement and simulated drag produce reversible draft without commit
+PASS coordinate preview, confirmation, cancellation, undo and redo
+PASS route creation and undo
+PASS explicit coordinate transfer to weather and elevation without external fetch
+PASS Persian switch and RTL status
+PASS offline status event
+PASS Risk Lab navigation, worker payload/cancel and finance simulation (DOM double)
+PASS stale energy results cleared and integrated report screen renders

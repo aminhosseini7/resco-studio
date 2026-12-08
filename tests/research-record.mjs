@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';import {pathToFileURL} from 'node:url';
+const b=pathToFileURL(process.argv[2]+'/').href;
+const {buildReport,verifyReport,reportHtml,reportSummary}=await import(b+'study-report.mjs');
+const {responseWindow}=await import(b+'job-window.mjs');
+const {loadEngine,analyze}=await import(b+'optimizer.mjs');const {EXAMPLES}=await import(b+'examples.mjs');
+const project=EXAMPLES.find(x=>x.id==='benchmark').create(),engine=await loadEngine(),network=await analyze(engine,project);
+assert.equal(network.objective,260);assert.equal(network.gap,0);
+project.settings.name='SECRET <script>alert(1)</script>';
+const context={project,network,finance:null,research:{energy:{editor:'SECRET',result:{status:'infeasible',objective:null,data:{currency:'USD'}}}},risk:null,registry:[{note:'PRIVATE'}]};
+const compact=await buildReport(context);assert(await verifyReport(compact));assert(!JSON.stringify(compact).includes('SECRET'));assert(!JSON.stringify(compact).includes('PRIVATE'));assert.equal(compact.sections[0].metrics.objective,260);assert.equal(compact.sections[2].metrics.objective,null);assert.equal(compact.sections[1].status,'not_run');assert.equal(compact.sections[5].metrics.records,1);
+const full=await buildReport(context,{includeInputs:true,includeRegistry:true});assert(await verifyReport(full));assert(full.reproduction.networkProject.settings.name.includes('SECRET'));assert.equal(full.dataRegister[0].note,'PRIVATE');full.sections[0].metrics.cost=0;assert(!(await verifyReport(full)));
+const x=structuredClone(compact);x.sections[0].title='<script>alert(1)</script>';assert(!reportHtml(x).includes('<script>'));assert(reportHtml(x).includes('&lt;script&gt;'));assert(!reportHtml(compact).includes('SECRET'));
+assert.equal(responseWindow(65000,'risk',{}, {totalSeconds:300,perSolve:30}),420000);assert.equal(responseWindow(180000,'prepare'),225000);assert.equal(responseWindow(65000,'solve',{timeLimit:600}),690000);assert.equal(responseWindow(65000,'risk',{}, {totalSeconds:Infinity}),153000);
+console.log('PASS actual benchmark, missing values, opt-in disclosure, tamper detection, escaped HTML, job time budgets');

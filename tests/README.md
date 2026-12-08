@@ -22,3 +22,6 @@ CBC's unconstrained unbounded LP discrepancy is documented; CLP and analytical r
 Run `python verify.py` for current portable regression, annual and public teaching examples. The commands above intentionally target 1.5.3 historical independent experiments. See `results-1.6.0` for actual new logs.
 
 Version 1.9.0: `node tests/risk-lab.mjs "$PWD/tools/resco/src-1.9.0"` tests deterministic random draws, empirical tails, rank ties, network risk and outage policy with real HiGHS, simple NPV analytical oracles and Pareto dominance. Results are synthetic. See `tests/results-1.9.0/`.
+
+## Version 2.0.0
+Run `python verify.py` from the repository root. New research-record checks test a real benchmark solve, redaction by default, missing results, HTML escaping, digest verification and watchdog budgets. Current cross-solver matrices and results are under `results-2.0.0/`. Reproduce with `node tests/previous/independent.mjs tools/resco/src-2.0.0 matrices.jsonl` followed by `python tests/cbc_compare.py matrices.jsonl cbc-results.json` and `python tests/clp_check.py` (native COIN-OR libraries and Python scipy/numpy required). Browser and live API checks remain blocked. Earlier logs are historical.
