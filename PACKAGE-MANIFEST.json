@@ -1100,6 +1100,23 @@
     "tools/resco/src-2.0.2/world-land.mjs": "d73720feaf1019db7bba615129275720839cf23c8aa745cc35284b37de43c177",
     "tools/resco/sw.js": "850d043fc46c89347b80b05048b00566a57948e14263e7146d9d427ad3c2151e",
     "tools/resco/templates/RESCO_Excel_Input_Template.xlsx": "7e1b1307024e89765afa2958c1eb8775e6891669d9ab4b9b6619e6126ede6d58",
-    "verify.py": "b1f46b5d13a37c841bed234aac97f74d30954b4b6f39f0f1317e03c3a14aacc6"
+    "verify.py": "b1f46b5d13a37c841bed234aac97f74d30954b4b6f39f0f1317e03c3a14aacc6",
+    "publication/post-release-validation-2.0.2/REPORT-FA.md": "637aff0f8ed31d32babe84b7bec49b7fccc4e8f7640ba4574a76f103864433d7",
+    "publication/post-release-validation-2.0.2/manuscript/paper.md": "dadd371fd5a444042a3b0ad083cee0ea5bea971df416a0465f251341cc9d714c",
+    "publication/post-release-validation-2.0.2/manuscript/paper.bib": "be21a91b2a1beb51b95802bc9081febe0cbc4bd0f9a0f560798d055fc1a0294a",
+    "publication/post-release-validation-2.0.2/validation/README.md": "05b931df8fae7eaf9d82e9616b9a35f189d55f6b490bcbd4dab691531666ff57",
+    "publication/post-release-validation-2.0.2/validation/SOURCES.md": "a8c35063401a51ff6b9dd4aae379244950c2dd52f49c642df8983037e250c30a",
+    "publication/post-release-validation-2.0.2/validation/reproduce.mjs": "b2771aa8233bdd986d69690ad24eb5e9e126ac8f9210eb7b38fb9546e62284a5",
+    "publication/post-release-validation-2.0.2/validation/independent.py": "0d2f0d94dec250e2e80ea3e8fd084bea8c95fff73d5dd07e36667c6ba11a7fba",
+    "publication/post-release-validation-2.0.2/validation/cbc_compare.py": "486c985855dc8e8b4a47b83a9dde62731f35b10311c6a35d10dc100e38b59971",
+    "publication/post-release-validation-2.0.2/validation/canberra-reproduce.mjs": "3322f485bdbf45d45da84cb8bc604c88a25e0195edaa8429ca840c0fec788bc6",
+    "publication/post-release-validation-2.0.2/validation/canberra_independent.py": "2f8fba64b4dac4a23a54d5fabbad7c53c9b51964245bf310a8aad796bb04f12b",
+    "publication/post-release-validation-2.0.2/validation/resco-results.json": "b225089b87a8b127939fb980bf445d2ca1e9a3fa24c2972fa53c145eacf9c2e9",
+    "publication/post-release-validation-2.0.2/validation/independent-results.json": "26744859c85263c99733d0835b45a574ca073b98c4a0cd58604b1e5026184038",
+    "publication/post-release-validation-2.0.2/validation/canberra-resco.json": "d5e9d6af560208da84ae1a69f9c1d34e16b764085f5b00269e76dc126f88e511",
+    "publication/post-release-validation-2.0.2/validation/canberra-cbc.json": "7c3df25fd359c66b2c9a5613e836a77c6f44360f00e9dc964bc48841195cbb0d",
+    "publication/post-release-validation-2.0.2/validation/portable-verification.txt": "a396b4ce431cd563089f1407f4121bb5af7d1287abd36df3043611814508f8df",
+    "publication/post-release-validation-2.0.2/empirical/MEASURED-CASE-PLAN.md": "cba29714aeec73eb64c08be62bc20c0721148e4a3bd79a786d1354e28478cc87",
+    "publication/post-release-validation-2.0.2/empirical/DATA-REQUEST.csv": "c175177ae6ef12a53ec33ea21ff326f35ea11c7a33054bc0450a1271e7203621"
   }
 }

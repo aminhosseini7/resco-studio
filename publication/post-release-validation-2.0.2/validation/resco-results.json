@@ -1,0 +1,82 @@
+[
+  {
+    "name": "OR-Library cap71",
+    "status": "optimal",
+    "objective": 932615.75,
+    "gap": 0,
+    "audit": true,
+    "size": {
+      "columns": 914,
+      "rows": 930,
+      "nonzeros": 3394,
+      "integers": 32
+    },
+    "seconds": 0.6186293310000001,
+    "reference": 932615.75,
+    "issues": null
+  },
+  {
+    "name": "OR-Library cap71 / capacity 20000",
+    "status": "optimal",
+    "objective": 932615.75,
+    "gap": 0,
+    "audit": true,
+    "size": {
+      "columns": 914,
+      "rows": 930,
+      "nonzeros": 3394,
+      "integers": 32
+    },
+    "seconds": 0.18009346900000003,
+    "reference": null,
+    "issues": null
+  },
+  {
+    "name": "OR-Library cap71 / capacity 10000",
+    "status": "optimal",
+    "objective": 940973.6375,
+    "gap": 0,
+    "audit": true,
+    "size": {
+      "columns": 914,
+      "rows": 930,
+      "nonzeros": 3394,
+      "integers": 32
+    },
+    "seconds": 0.09522523100000012,
+    "reference": null,
+    "issues": null
+  },
+  {
+    "name": "OR-Library cap71 / capacity 3000",
+    "status": "infeasible",
+    "objective": null,
+    "gap": null,
+    "audit": null,
+    "size": {
+      "columns": 914,
+      "rows": 930,
+      "nonzeros": 3394,
+      "integers": 32
+    },
+    "seconds": 0.05652258800000004,
+    "reference": null,
+    "issues": null
+  },
+  {
+    "name": "GAMS Dantzig transport (USD thousands)",
+    "status": "optimal",
+    "objective": 153.675,
+    "gap": null,
+    "audit": true,
+    "size": {
+      "columns": 11,
+      "rows": 5,
+      "nonzeros": 17,
+      "integers": 0
+    },
+    "seconds": 0.003008638000000019,
+    "reference": 153.675,
+    "issues": null
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "factor": 0.9,
+    "variables": 291,
+    "constraints": 337,
+    "wasm_objective": 1252240.3323762545,
+    "cbc_capacity": [
+      1.2958891543027038,
+      0.0,
+      1.7079682586645715
+    ],
+    "absolute_difference": 2.3283064365386963e-10,
+    "max_capacity_difference": 7.327471962526033e-15,
+    "match": true,
+    "cbc_status": "optimal",
+    "primary": 0,
+    "secondary": 0,
+    "flags": [
+      1,
+      0,
+      0
+    ],
+    "seconds": 0.021173277999992024,
+    "objective": 1252240.3323762547,
+    "native_objective": 1252240.3323762543,
+    "max_primal_violation": 2.220446049250313e-16,
+    "max_integer_violation": 0.0,
+    "primal_ok": true
+  },
+  {
+    "factor": 1.1,
+    "variables": 291,
+    "constraints": 337,
+    "wasm_objective": 1530515.9617932003,
+    "cbc_capacity": [
+      1.583864521925527,
+      0.0,
+      2.0875167605900313
+    ],
+    "absolute_difference": 2.3283064365386963e-10,
+    "max_capacity_difference": 1.7763568394002505e-15,
+    "match": true,
+    "cbc_status": "optimal",
+    "primary": 0,
+    "secondary": 0,
+    "flags": [
+      1,
+      0,
+      0
+    ],
+    "seconds": 0.01981619899999032,
+    "objective": 1530515.9617932,
+    "native_objective": 1530515.9617931999,
+    "max_primal_violation": 4.440892098500626e-16,
+    "max_integer_violation": 0.0,
+    "primal_ok": true
+  },
+  {
+    "factor": 1.5,
+    "variables": 291,
+    "constraints": 337,
+    "wasm_objective": 2087067.2206270914,
+    "cbc_capacity": [
+      2.1598152571711733,
+      0.0,
+      2.8466137644409475
+    ],
+    "absolute_difference": 1.3969838619232178e-09,
+    "max_capacity_difference": 5.773159728050814e-15,
+    "match": true,
+    "cbc_status": "optimal",
+    "primary": 0,
+    "secondary": 0,
+    "flags": [
+      1,
+      0,
+      0
+    ],
+    "seconds": 0.017242584000030092,
+    "objective": 2087067.22062709,
+    "native_objective": 2087067.2206270904,
+    "max_primal_violation": 4.440892098500626e-16,
+    "max_integer_violation": 0.0,
+    "primal_ok": true
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "demandMultiplier": 0.9,
+    "totalDemandMWh": 6.479999999999993,
+    "objective": 1252240.3323762545,
+    "gap": 0,
+    "capacities": [
+      {
+        "id": "PV",
+        "bus": "Canberra",
+        "capacityAdded": 1.2958891543027062,
+        "capacity": 1.2958891543027062,
+        "investment": 842327.950296759
+      },
+      {
+        "id": "Wind",
+        "bus": "Canberra",
+        "capacityAdded": 0,
+        "capacity": 0,
+        "investment": 0
+      },
+      {
+        "id": "Battery",
+        "bus": "Canberra",
+        "capacityAdded": 1.7079682586645641,
+        "capacity": 1.7079682586645641,
+        "investment": 409912.3820794954
+      }
+    ],
+    "audit": true,
+    "size": {
+      "columns": 387,
+      "rows": 433,
+      "nonzeros": 917,
+      "integers": 48
+    }
+  },
+  {
+    "demandMultiplier": 1.1,
+    "totalDemandMWh": 7.920000000000001,
+    "objective": 1530515.9617932003,
+    "gap": 0,
+    "capacities": [
+      {
+        "id": "PV",
+        "bus": "Canberra",
+        "capacityAdded": 1.583864521925528,
+        "capacity": 1.583864521925528,
+        "investment": 1029511.9392515932
+      },
+      {
+        "id": "Wind",
+        "bus": "Canberra",
+        "capacityAdded": 0,
+        "capacity": 0,
+        "investment": 0
+      },
+      {
+        "id": "Battery",
+        "bus": "Canberra",
+        "capacityAdded": 2.0875167605900296,
+        "capacity": 2.0875167605900296,
+        "investment": 501004.0225416071
+      }
+    ],
+    "audit": true,
+    "size": {
+      "columns": 387,
+      "rows": 433,
+      "nonzeros": 917,
+      "integers": 48
+    }
+  },
+  {
+    "demandMultiplier": 1.5,
+    "totalDemandMWh": 10.79999999999999,
+    "objective": 2087067.2206270914,
+    "gap": 0,
+    "capacities": [
+      {
+        "id": "PV",
+        "bus": "Canberra",
+        "capacityAdded": 2.1598152571711773,
+        "capacity": 2.1598152571711773,
+        "investment": 1403879.9171612652
+      },
+      {
+        "id": "Wind",
+        "bus": "Canberra",
+        "capacityAdded": 0,
+        "capacity": 0,
+        "investment": 0
+      },
+      {
+        "id": "Battery",
+        "bus": "Canberra",
+        "capacityAdded": 2.8466137644409417,
+        "capacity": 2.8466137644409417,
+        "investment": 683187.303465826
+      }
+    ],
+    "audit": true,
+    "size": {
+      "columns": 387,
+      "rows": 433,
+      "nonzeros": 917,
+      "integers": 48
+    }
+  }
+]

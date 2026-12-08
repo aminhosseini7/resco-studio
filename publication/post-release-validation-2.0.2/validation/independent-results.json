@@ -1,0 +1,105 @@
+{
+  "cbc_version": "2.10.12",
+  "cases": [
+    {
+      "name": "OR-Library cap71",
+      "variables": 816,
+      "constraints": 66,
+      "absolute_difference": 1.1641532182693481e-10,
+      "match": true,
+      "cbc_status": "optimal",
+      "primary": 0,
+      "secondary": 0,
+      "flags": [
+        1,
+        0,
+        0
+      ],
+      "seconds": 0.07368157299998757,
+      "objective": 932615.7500000001,
+      "native_objective": 932615.7500000001,
+      "max_primal_violation": 9.094947017729282e-13,
+      "max_integer_violation": 0.0,
+      "primal_ok": true
+    },
+    {
+      "name": "OR-Library cap71 / capacity 20000",
+      "variables": 816,
+      "constraints": 66,
+      "absolute_difference": 0.0,
+      "match": true,
+      "cbc_status": "optimal",
+      "primary": 0,
+      "secondary": 0,
+      "flags": [
+        1,
+        0,
+        0
+      ],
+      "seconds": 0.07857721299996001,
+      "objective": 932615.75,
+      "native_objective": 932615.7500000001,
+      "max_primal_violation": 1.1368683772161603e-13,
+      "max_integer_violation": 0.0,
+      "primal_ok": true
+    },
+    {
+      "name": "OR-Library cap71 / capacity 10000",
+      "variables": 816,
+      "constraints": 66,
+      "absolute_difference": 0.0,
+      "match": true,
+      "cbc_status": "optimal",
+      "primary": 0,
+      "secondary": 0,
+      "flags": [
+        1,
+        0,
+        0
+      ],
+      "seconds": 0.07348716899997498,
+      "objective": 940973.6375,
+      "native_objective": 940973.6375000002,
+      "max_primal_violation": 1.8189894035458565e-12,
+      "max_integer_violation": 0.0,
+      "primal_ok": true
+    },
+    {
+      "name": "OR-Library cap71 / capacity 3000",
+      "variables": 816,
+      "constraints": 66,
+      "absolute_difference": null,
+      "match": true,
+      "cbc_status": "infeasible",
+      "primary": 0,
+      "secondary": 1,
+      "flags": [
+        0,
+        1,
+        0
+      ],
+      "seconds": 0.004809119000015016
+    },
+    {
+      "name": "GAMS Dantzig transport (USD thousands)",
+      "variables": 6,
+      "constraints": 5,
+      "absolute_difference": 0.0,
+      "match": true,
+      "cbc_status": "optimal",
+      "primary": -1,
+      "secondary": -1,
+      "flags": [
+        1,
+        0,
+        0
+      ],
+      "seconds": 0.00033740800000714444,
+      "objective": 153.675,
+      "native_objective": 153.675,
+      "max_primal_violation": 0.0,
+      "max_integer_violation": 0.0,
+      "primal_ok": true
+    }
+  ]
+}
