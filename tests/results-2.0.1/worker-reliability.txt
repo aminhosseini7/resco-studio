@@ -1,0 +1,6 @@
+PASS hanging storage read: bounded and bypassed, reconstructed engine digest matches
+PASS hanging storage write: bounded, no repeated stall for subsequent chunks
+PASS manual verified WASM available in memory when storage never completes
+PASS strict import failure and corrupt engine rejection unchanged
+PASS real engine initialization from imported WASM without IndexedDB (Node shim)
+PASS two sequential real benchmark solves on same initialized engine, 260 / zero gap

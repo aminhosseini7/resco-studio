@@ -1,14 +1,14 @@
-# Draft outreach — send only after author review
-
-Subject: RESCO Studio: a browser-based research tool for renewable supply-chain optimization
+# Draft academic outreach (send after author approval and public archive)
+Subject: RESCO Studio 2.0.2 — browser-based renewable supply-chain optimization
 
 Dear Professor [Name],
 
-I am developing RESCO Studio, a browser-based environment for reproducible experiments in renewable supply-chain network design and chronological energy planning. The software provides LP/MILP models, finite-scenario stochastic and robust optimization, and cost–emissions trade-off analysis, with computation performed locally in the browser.
+I am developing RESCO Studio, a browser-based research environment for renewable material supply chains and chronological energy planning. It combines mathematical optimization, scenario analysis, geographic network design and risk reporting with local computation using HiGHS.
 
-Version 1.5.3 has a validation bundle with analytic benchmarks and comparisons using HiGHS, CBC and CLP. It also includes a public-weather-based energy planning demonstration; the engineering inputs are illustrative rather than industrially calibrated.
+The version 2.0.2 research candidate includes reproducible numerical tests, and browser runs of facility-location, biomass and Canberra energy examples. The engineering inputs are illustrative, and industrial validation remains open. I would welcome feedback on the modeling assumptions, reproducibility, and possible research collaborations.
 
-I would welcome your feedback on the mathematical formulations, reproducibility and potential research applications. The software is available at https://amin-hosseini.ir/tools/resco/ .
+Live demonstration: https://amin-hosseini.ir/tools/resco/launch-2.0.2.html
+After publication, include the verified repository and version DOI.
 
 Best regards,
 Amin Hosseini

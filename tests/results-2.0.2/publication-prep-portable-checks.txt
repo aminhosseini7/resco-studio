@@ -1,0 +1,17 @@
+PASS: 1088 packaged files
+PASS: scientific-regression
+PASS: analytical
+PASS: edge
+PASS: random
+PASS: engine-test
+PASS: ui-smoke
+PASS: sw-test
+PASS: annual-weather
+PASS: published-examples
+PASS: data-hub
+PASS: gis
+PASS: risk-lab
+PASS: research-record
+PASS: worker-reliability
+PASS: local-wasm
+All portable checks passed. Browser, live API and production deployment are NOT covered.

@@ -10,9 +10,9 @@ for name, expected in manifest['files'].items():
 print(f"PASS: {len(manifest['files'])} packaged files",flush=True)
 if '--hash-only' in sys.argv:sys.exit(0)
 if not shutil.which('node'):raise SystemExit('Node.js 22 is needed to run tests.')
-base=root/'tools/resco/src-2.0.0'
+base=root/'tools/resco/src-2.0.2'
 prev=root/'tests/previous';current=root/'tests/current'
-checks=[(prev,n) for n in ['scientific-regression','analytical','edge','random']]+[(current,n) for n in ['engine-test','ui-smoke','sw-test']]+[(root/'tests',n) for n in ['annual-weather','published-examples','data-hub','gis','risk-lab','research-record']]
+checks=[(prev,n) for n in ['scientific-regression','analytical','edge','random']]+[(current,n) for n in ['engine-test','ui-smoke','sw-test']]+[(root/'tests',n) for n in ['annual-weather','published-examples','data-hub','gis','risk-lab','research-record','worker-reliability','local-wasm']]
 for folder,name in checks:
     target=base.parent if name=='sw-test' else base
     result=subprocess.run(['node',str(folder/(name+'.mjs')),str(target)],cwd=root,capture_output=True,text=True)

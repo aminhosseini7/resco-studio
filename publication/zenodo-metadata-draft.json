@@ -1,8 +1,8 @@
 {
   "title": "RESCO Studio — Renewable Energy Supply Chain Optimizer",
-  "description": "Browser-based optimization environment for material supply chains and chronological renewable energy planning. Version 2.0.0 with independently reproducible validation materials. Illustrative models; not a certified industrial engineering tool.",
+  "description": "Browser-based optimization environment for material supply chains and chronological renewable energy planning. Version 2.0.2 with independently reproducible validation materials. Illustrative models; not a certified industrial engineering tool.",
   "upload_type": "software",
-  "version": "2.0.0",
+  "version": "2.0.2",
   "creators": [{"name": "Hosseini, Amin"}],
   "keywords": ["supply chain optimization", "renewable energy", "mixed integer linear programming", "WebAssembly", "stochastic programming"],
   "related_identifiers": [{"identifier": "10.1016/j.cie.2025.111294", "relation": "references", "scheme": "doi"}]

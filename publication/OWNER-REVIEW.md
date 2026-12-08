@@ -1,13 +1,11 @@
-# Owner approval before public distribution
-
-- [ ] Confirm copyright ownership, contributions, year and rights to release proprietary RESCO code under MIT (or select another OSI-approved license).
-- [ ] Review third-party licenses, dataset terms and attribution; preserve notices. Check all previous version assets too.
-- [ ] Review manuscript, author/affiliation/ORCID/funding, AI disclosure and actual human scientific contributions.
-- [ ] Review email addresses and public profile links, test logs and all content for intended disclosure.
-- [ ] Verify browser operation of 1.9.0 on the actual domain and preserve existing project data.
-- [ ] If MIT is approved, create root LICENSE from the standard MIT text (remove the draft warning and confirm copyright line). Scope it to original RESCO code and explicitly preserve third-party rights; review data and manuscript licensing separately.
-- [ ] Confirm citation metadata and version; add real release date only when published.
-- [ ] After approval make repository public, connect Zenodo, and create a reviewed release/tag v1.9.0. Do not claim DOI before deposit. Add exact DOI to citation and manuscript as appropriate.
-- [ ] Check JOSS eligibility and current policies before submission: https://joss.readthedocs.io/en/latest/submitting.html .
-
-No checkbox represents a completed human approval. Repository name and MIT recommendation are proposed, not legal determinations.
+# Owner approval before public distribution — v2.0.2
+- [ ] Confirm ownership or permission to distribute all original RESCO code and documentation, contributor rights, copyright attribution/year, and the MIT license grant.
+- [ ] Verify third-party redistribution rights, historical versions, data attribution, and review the repository history and files for unintended disclosure. See RIGHTS-INVENTORY.md.
+- [ ] Personally verify paper, results, author/affiliation/ORCID/funding, human scientific contribution, and AI disclosure. No affiliation, ORCID or funding has been invented.
+- [x] Owner-observed online benchmark, biomass, Canberra, Risk Lab, report export, save notification. See ONLINE-ACCEPTANCE-2.0.2.md.
+- [ ] Recovery after restart and complete offline reload: waived as release blockers by owner; not passed or verified.
+- [ ] Decide whether to accept the remaining limitations for public release. Do not claim industrial certification.
+- [ ] After approval activate the prepared MIT text as root LICENSE (scope original code; preserve third-party notices), then regenerate the package manifest and verify it.
+- [ ] Push the reviewed candidate to the private repository, check Actions, review public visibility and enable Zenodo integration before publishing tag v2.0.2.
+- [ ] Add actual version DOI only after Zenodo publishes the archive; update citation metadata on main and website without changing the archived tag.
+- [ ] Check current JOSS eligibility including public development history, real research use and required human review. Do not submit prematurely.

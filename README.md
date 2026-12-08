@@ -1,12 +1,12 @@
-# RESCO Studio 2.0.0 — research release candidate
+# RESCO Studio 2.0.2 — research release candidate — scientific publication preparation
 
 Browser-based research environment for renewable supply-chain design and chronological energy planning. This private review package is a runtime release candidate, not an approved open-source release, a published archive or an accepted paper.
 
-Live demonstration: [RESCO Studio](https://amin-hosseini.ir/tools/resco/). The demonstration remains separate from this proposed research repository.
+Live demonstration: [RESCO Studio 2.0.2](https://amin-hosseini.ir/tools/resco/launch-2.0.2.html). Selected owner-observed online examples passed; see [online acceptance evidence](publication/ONLINE-ACCEPTANCE-2.0.2.md). The demonstration remains separate from this proposed research repository.
 
-## First repository upload
+## Update the research repository
 
-This is a complete standalone repository for a first private upload. No earlier package or patch is needed. Extract all contents into the cloned `resco-studio` repository, including `.github`, and commit/push using GitHub Desktop. See [Persian step-by-step instructions](START-HERE-FA.md). The website repository remains separate; uploading here does not deploy the live demo. The package manifest is a release snapshot and must be updated after intentional file changes.
+This is a complete standalone repository for a private update or first upload. No earlier package or patch is needed. Extract all contents into the cloned `resco-studio` repository, including `.github`, and commit/push using GitHub Desktop. See [Persian step-by-step instructions](START-HERE-FA.md). The website repository remains separate; uploading here does not deploy the live demo. The package manifest is a release snapshot and must be updated after intentional file changes.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ For a first test select Facility Location Benchmark: objective 260, relative MIP
 
 ## Reproduce tests
 
-With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). This checks every file in the package manifest and executes reference, edge, analytical, randomized, UI shim, network and service-worker simulation tests. It does not run a real browser, verify a public server, or run the separate CBC/CLP checks. For additional validation see [tests/README.md](tests/README.md). Historical results remain version-specific; current results are under tests/results-2.0.0.
+With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). This checks every file in the package manifest and executes reference, edge, analytical, randomized, UI shim, network and service-worker simulation tests. It does not run a real browser, verify a public server, or run the separate CBC/CLP checks. For additional validation see [tests/README.md](tests/README.md). Historical results remain version-specific; current results are under tests/results-2.0.2.
 
 ## Research materials
 
@@ -43,4 +43,10 @@ The owner's approval, rights review and author review are pending. [LICENSE-MIT-
 [Guide](tools/resco/documentation/RISK-LAB-1.9.0.md) — seeded synthetic network Monte Carlo with fixed or adaptive investment, single-route outage, conditional audited cost statistics, independent financial NPV simulation, rank sensitivity, Pareto comparison, and local JSON/Markdown export. No calibrated distributions, no industrial validation, no live browser confirmation.
 
 ## 2.0.0 — research record and reliability
-See [research record guide](tools/resco/documentation/RESEARCH-2.0.0.md), [Persian release report](REPORT-2.0.0-FA.md), and [publication checklist](publication/RELEASE-2.0.0-FA.md). This is an unpublished candidate, not a certified industrial product.
+See [research record guide](tools/resco/documentation/RESEARCH-2.0.0.md), [historical release report](REPORT-2.0.0-FA.md), and [publication checklist](publication/RELEASE-2.0.0-FA.md). This is an unpublished candidate, not a certified industrial product.
+
+## 2.0.1 — worker reliability hotfix
+See [incident report and instructions](REPORT-2.0.1-FA.md). Offline shell installation is explicitly requested in solver controls to avoid competing with the first solve. The verified solver remains available in the same worker after successful preparation; storage failure permits session-only use.
+
+## 2.0.2 — local WASM initialization
+[Persian diagnosis and release notes](REPORT-2.0.2-FA.md). Compile verified bytes and use the wrapper instantiation hook; no second network fetch of raw WASM during initialization. All 15 portable test groups passed again. Owner-observed online benchmark, biomass, energy, risk and research export succeeded. Recovery and complete offline reload remain unverified. See [publication guide](publication/RELEASE-2.0.2-FA.md).

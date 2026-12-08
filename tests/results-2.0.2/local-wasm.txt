@@ -1,0 +1,2 @@
+PASS browser-like wrapper path, all network blocked, verified in-memory WASM, benchmark 260 / gap 0
+PASS manual import and subsequent actual solve with no network or IndexedDB in browser-like worker shim
