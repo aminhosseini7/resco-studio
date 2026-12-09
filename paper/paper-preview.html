@@ -296,11 +296,12 @@ frontier. The models use simplified planning-scale energy physics and
 illustrative engineering inputs; they do not establish power-system
 stability, field reliability or bankability.</p>
 <h1 id="research-impact-statement">Research impact statement</h1>
-<p>The accompanying version 1.5.3 validation bundle provides executable
-examples and comparison scripts. A seeded set of 2,000 two-facility
-location instances matched an enumerative oracle, including 860
-infeasible cases. In a new cross-solver study, 56 optimal matrices and
-one infeasible matrix agreed with CBC <span class="citation"
+<p>The earlier version 1.5.3 validation bundle provides executable
+examples and comparison scripts; these historical experiments are
+distinguished from the new tests of v2.0.2 below. A seeded set of 2,000
+two-facility location instances matched an enumerative oracle, including
+860 infeasible cases. In a new cross-solver study, 56 optimal matrices
+and one infeasible matrix agreed with CBC <span class="citation"
 data-cites="cbc">(COIN-OR contributors, n.d.)</span>; one unconstrained
 unbounded LP received a discrepant CBC interface status and was
 independently confirmed as unbounded using CLP and an analytical
@@ -352,7 +353,8 @@ risk studies, and a cross-module research-record export. The 2.0.0
 candidate was rechecked against CBC and CLP; the 2.0.2 reliability
 update preserves the mathematical model and raw WASM engine and
 initializes from verified bytes. All fifteen portable test groups passed
-again during preparation of the 2.0.2 publication package. The owner
+again during the post-publication audit of the local v2.0.2 package with
+its DOI documentation patch (1,100 manifest entries verified). The owner
 demonstrated the versioned live page: facility location objective 260
 CU, biomass objective 36771.300661 USD, and Canberra objective
 1391378.147 AUD over 48 hours, each with reported zero relative MIP gap.
@@ -366,12 +368,94 @@ integration and measured industrial validation remain open. All costs
 and risk assumptions in the examples are illustrative. The record
 combines separately scoped analyses and does not assert a coupled
 physical model.</p>
-<p>The software archive is published; rights review and human
-verification of this manuscript remain pending. This document is not
-submitted or accepted.</p>
+<h1 id="post-publication-benchmark-extension">Post-publication benchmark
+extension</h1>
+<p>The OR-Library cap71 instance from the problem collection associated
+with <span class="citation" data-cites="beasley1988">Beasley
+(1988)</span> provides a published reference for a 16-warehouse,
+50-customer facility-location model <span class="citation"
+data-cites="orlibcap">(Beasley, n.d.)</span>. We transcribed the
+numerical instance from the primary public text file because direct file
+retrieval was unavailable in the execution environment. The costs of
+allocating an entire customer demand were divided by that demand to
+obtain unit transport costs; warehouse opening was represented through
+facility activation and unit-yield processing with no added costs. The
+underlying formulation permits split deliveries. The original capacity
+of each warehouse equals total system demand (58,268), so this instance
+alone does not stress binding capacities. The reference objective
+932,615.750 was recovered exactly in RESCO (914 columns, 930 rows), with
+zero reported relative MIP gap and a passed primal audit. The original
+dataset has not been independently byte-verified against a fresh
+download; the transcription should be checked before redistribution.</p>
+<p>To test binding capacities and infeasibility, three explicitly
+modified cases replace every warehouse capacity by 20,000, 10,000, or
+3,000 units. The first two obtain objectives 932,615.750 and
+940,973.6375; the third is infeasible since combined capacity is 48,000,
+below demand. An independently constructed standard mixed-integer
+formulation (816 variables, 66 constraints), solved by CBC 2.10.12,
+agrees in status and objective for all four cases. The three modified
+cases are sensitivity experiments, not additional published benchmark
+results. In the Dantzig transportation example as documented by GAMS
+<span class="citation" data-cites="gams_transport">(Rosenthal,
+n.d.)</span>, RESCO and a separately constructed CBC model both obtain
+153.675 thousand USD, equal to the documented optimum. Across these five
+network experiments, the maximum absolute objective difference for
+optimal cases is approximately 1.16e-10 in the respective model units.
+The acceptance tolerance was 0.001 objective units, with status and
+primal feasibility checks. The GAMS case is continuous LP; the RESCO
+interface does not report a MIP gap for it.</p>
+<p>The previously bundled Canberra 48-hour weather case was also
+recomputed at 90%, 110%, and 150% of its illustrative base demand. RESCO
+objectives were AUD 1,252,240.3324, 1,530,515.9618, and 2,087,067.2206.
+All three were optimal with zero reported relative MIP gap and a passed
+audit; the independently reconstructed reduced CBC model (291 variables,
+337 constraints) matched objectives within AUD 0.01 and all three
+installed capacities within 1e-6 of their model units. The maximum
+objective difference was approximately 1.40e-9 AUD. The historical
+weather profile is bundled and attributed to NASA POWER; no fresh source
+download, measured electricity demand, or field-calibrated engineering
+costs were obtained. These are numerical replication and sensitivity
+tests, not evidence of realized industrial savings or predictive
+validity. All results and scripts are provided in the post-publication
+validation supplement; they are not asserted to have been part of the
+immutable v2.0.2 Zenodo archive.</p>
+<p>The software archive is published; rights review, human verification,
+evidence of independent research use, and eligibility for journal
+submission remain pending. This document is not submitted or
+accepted.</p>
+<h1 id="version-2.0.4-offline-stability-extension">Version 2.0.4 offline
+stability extension</h1>
+<p>The v2.0.4 runtime moves offline download orchestration from the
+service worker to the foreground page, with bounded parallelism,
+per-file retries and verified cache reuse. It retains the mathematical
+model modules and raw HiGHS 1.16.0 WASM bytes. On 9 December 2026 the
+owner reported acceptance on Microsoft Edge: the initial attempt
+reported two failed engine chunks; retry produced 139/139 verified
+resources. After network disconnection, the owner confirmed ordinary
+page reload, Facility Location optimization (260 CU, zero relative MIP
+gap), and browser restart with saved-project recovery and optimization.
+The browser build, OS build, and detailed final output logs were not
+supplied. These are owner-reported acceptance observations, not
+independent multi-browser verification. Portable tests are documented
+separately. Online preparation and live data services still require
+connectivity. The v2.0.2 DOI is historical; a version-specific v2.0.4
+DOI is pending. No industrial or peer-review certification is
+inferred.</p>
 <h1 class="unnumbered" id="references">References</h1>
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" role="list">
+<div id="ref-beasley1988" class="csl-entry" role="listitem">
+Beasley, J. E. 1988. <span>“An Algorithm for Solving Large Capacitated
+Warehouse Location Problems.”</span> <em>European Journal of Operational
+Research</em> 33: 314–25. <a
+href="https://doi.org/10.1016/0377-2217(88)90175-0">https://doi.org/10.1016/0377-2217(88)90175-0</a>.
+</div>
+<div id="ref-orlibcap" class="csl-entry" role="listitem">
+———. n.d. <span>“<span>OR-Library</span>: Capacitated Warehouse
+Location.”</span> <a
+href="https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html"
+class="uri">https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html</a>.
+</div>
 <div id="ref-bertsimas2004" class="csl-entry" role="listitem">
 Bertsimas, Dimitris, and Melvyn Sim. 2004. <span>“The Price of
 Robustness.”</span> <em>Operations Research</em>. <a
@@ -429,6 +513,12 @@ Rockafellar, R. Tyrrell, and Stanislav Uryasev. 2000.
 <span>“Optimization of Conditional Value-at-Risk.”</span> <em>Journal of
 Risk</em>. <a
 href="https://doi.org/10.21314/JOR.2000.038">https://doi.org/10.21314/JOR.2000.038</a>.
+</div>
+<div id="ref-gams_transport" class="csl-entry" role="listitem">
+Rosenthal, Richard E. n.d. <span>“A <span>GAMS</span> Tutorial:
+Transportation Problem Adapted from Dantzig (1963).”</span> <a
+href="https://www.gams.com/latest/docs/UG_Tutorial.html"
+class="uri">https://www.gams.com/latest/docs/UG_Tutorial.html</a>.
 </div>
 </div>
 </body>

@@ -21,3 +21,5 @@ for folder,name in checks:
     if name=='scientific-regression' and result.stdout.strip()!=(prev/'regression.txt').read_text(encoding='utf-8').strip():raise SystemExit('Reference regression output differs.')
     print('PASS:',name,flush=True)
 print('All portable checks passed. Browser, live API and production deployment are NOT covered.')
+
+subprocess.run([sys.executable,str(root/"tests/release-2.0.4/run.py")],cwd=root,check=True)

@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+const root=process.argv[2];const base=pathToFileURL(root+'/').href;
+const {ENGINE,acquireEngine,importEngine,verifyWasm,fetchPart,digest}=await import(base+'engine-download.mjs');
+const {loadEngine,analyze}=await import(base+'optimizer.mjs');
+const mem=()=>{const map=new Map();return{map,get:async k=>map.get(k),put:async(k,v)=>map.set(k,v.slice())}};
+const calls=[];
+const fileFetch=async (url)=>{const key=url.pathname.split('/').at(-1);calls.push(key);return new Response(await fs.readFile(url),{status:200});};
+const store=mem();let seen=0;
+await assert.rejects(acquireEngine(()=>{},{store,fetcher:async(url)=>++seen>3?new Response('',{status:404}):fileFetch(url),retries:0}),e=>e.code==='MISSING_CHUNK');
+assert.equal(store.map.size,3);calls.length=0;
+const raw=await acquireEngine(()=>{},{store,fetcher:fileFetch,retries:0});assert.equal(calls.length,ENGINE.chunks.length-3);assert.equal(await digest(raw),ENGINE.sha256);console.log('PASS interruption after 3 chunks; restart reused 3; fetched',calls.length,'of',ENGINE.chunks.length);
+calls.length=0;await acquireEngine(()=>{},{store,fetcher:fileFetch});assert.equal(calls.length,0);console.log('PASS cached full engine: zero network requests');
+store.map.delete('wasm');store.map.get('001.bin')[0]^=255;calls.length=0;await acquireEngine(()=>{},{store,fetcher:fileFetch});assert.deepEqual(calls,['001.bin']);console.log('PASS cached corrupt chunk: only invalid chunk refetched');
+const local=mem();await importEngine(raw,local);await acquireEngine(()=>{},{store:local,fetcher:()=>{throw Error('offline')}});console.log('PASS approved manual import and offline acquire');
+const bad=raw.slice();bad[10]^=255;await assert.rejects(importEngine(bad,local),e=>e.code==='INVALID_WASM_CHECKSUM');assert.equal(await digest(await local.get('wasm')),ENGINE.sha256);console.log('PASS tampered manual WASM rejected, prior valid engine preserved');
+await assert.rejects(importEngine(raw,{put:async()=>{throw Error('quota')}}),e=>e.code==='STORAGE_UNAVAILABLE');console.log('PASS import storage failure surfaced');
+const q={get:async()=>null,put:async()=>{throw Object.assign(new Error('quota'),{name:'QuotaExceededError'})}};let warn;await acquireEngine(p=>{warn=p.storageWarning},{store:q,fetcher:fileFetch});assert.equal(warn,'STORAGE_QUOTA_EXCEEDED');console.log('PASS quota failure: in-memory acquisition succeeds with warning');
+const retryStore=mem();let first=true;let retries=0;await acquireEngine(p=>{retries=p.retryCount},{store:retryStore,delay:async()=>{},fetcher:async url=>{if(first){first=false;return new Response(new Uint8Array(32768));}return fileFetch(url)}});assert.equal(retries,1);console.log('PASS corrupt network chunk retried');
+const testBytes=new Uint8Array(512).fill(7);const part={bytes:512,sha256:await digest(testBytes)};
+await assert.rejects(fetchPart('https://test.invalid',part,{stallMs:20,fetcher:async(u,{signal})=>new Promise((resolve,reject)=>signal.addEventListener('abort',()=>reject(new Error('aborted'))))}),e=>e.code==='DOWNLOAD_STALLED');console.log('PASS inactivity timeout (scaled to 20 ms)');
+await assert.rejects(fetchPart('https://test.invalid',part,{fetcher:async()=>new Response(testBytes.slice(0,10))}),e=>e.code==='DOWNLOAD_INTERRUPTED');console.log('PASS truncated transfer');
+await assert.rejects(fetchPart('https://test.invalid',part,{fetcher:async()=>new Response(new Uint8Array(513))}),e=>e.code==='INVALID_CHUNK_CHECKSUM');console.log('PASS oversized transfer');
+await assert.rejects(fetchPart('https://test.invalid',part,{fetcher:async()=>{throw TypeError('offline')}}),e=>e.code==='NETWORK_ERROR');console.log('PASS complete connection loss');
+// Real timed, small stream samples at target rates; not a full network or browser test.
+await Promise.all([.5,1,2,5,10,50].map(async rate=>{const started=performance.now();const chunk=128;let pos=0;const interval=chunk/(rate*1024)*1000;const response=new Response(new ReadableStream({async pull(controller){await new Promise(r=>setTimeout(r,interval));controller.enqueue(testBytes.slice(pos,pos+chunk));pos+=chunk;if(pos===testBytes.length)controller.close();}}));await fetchPart('https://test.invalid',part,{fetcher:async()=>response,stallMs:2000});console.log(`PASS paced 512-byte stream ${rate} KiB/s, elapsed ${Math.round(performance.now()-started)} ms`);}));
+const highs=await loadEngine(()=>{},raw);const project=JSON.parse(await fs.readFile(root+'/../datasets/benchmark.json','utf8'));const r=await analyze(highs,project);assert.equal(r.objective,260);assert.equal(r.gap,0);console.log('PASS reassembled engine initialized and solved actual benchmark 260 / gap 0');
+const {normalizeProject}=await import(base+'project.mjs');assert.equal(normalizeProject({...project,schemaVersion:1}).schemaVersion,2);assert.throws(()=>normalizeProject({...project,schemaVersion:999}));console.log('PASS schema 1 migration and unsupported schema rejection');
+// Worker protocol test via a Node self shim; no browser API coverage.
+const events=[];globalThis.self={postMessage:e=>events.push(e)};await import(base+'worker.mjs');assert.equal(events[0].release,'2.0.4');await self.onmessage({data:{release:'1.5.0',schema:1,type:'solve'}});assert.equal(events.at(-1).code,'VERSION_MISMATCH');await self.onmessage({data:{release:'2.0.4',schema:2,type:'solve',project,settings:{}}});assert.equal(events.at(-1).result.objective,260);console.log('PASS worker protocol version mismatch and actual benchmark (Node shim)');
+await self.onmessage({data:{release:'2.0.4',schema:2,type:'risk',project,study:{samples:2,demand:[1,1],supply:[1,1],transport:[1,1]}}});assert.equal(events.at(-1).type,'risk-result');assert.equal(events.at(-1).result.summary.optimal,2);assert.equal(events.at(-1).result.summary.cost.mean,260);console.log('PASS risk worker protocol with actual HiGHS engine');

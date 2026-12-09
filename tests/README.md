@@ -25,3 +25,6 @@ Version 1.9.0: `node tests/risk-lab.mjs "$PWD/tools/resco/src-1.9.0"` tests dete
 
 ## Version 2.0.0
 Run `python verify.py` from the repository root. New research-record checks test a real benchmark solve, redaction by default, missing results, HTML escaping, digest verification and watchdog budgets. Current cross-solver matrices and results are under `results-2.0.0/`. Reproduce with `node tests/previous/independent.mjs tools/resco/src-2.0.0 matrices.jsonl` followed by `python tests/cbc_compare.py matrices.jsonl cbc-results.json` and `python tests/clp_check.py` (native COIN-OR libraries and Python scipy/numpy required). Browser and live API checks remain blocked. Earlier logs are historical.
+
+## Version 2.0.4
+`python verify.py` runs the historical 2.0.2 suite and a separate 2.0.4 suite. `python tests/release-2.0.4/run.py` runs only the latter, including the foreground download and service worker simulation. Results are portable Node tests, not independent browser tests.
