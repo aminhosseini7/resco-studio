@@ -1,3 +1,5 @@
+> Historical pre-publication checklist/instructions retained below. Publication and DOI confirmed on 9 December 2026; see [current published status](PUBLISHED-STATUS-2.0.4.md). Do not recreate or move the published tag.
+
 # انتشار نسخه ۲٫۰٫۴ — دستورالعمل مالک
 
 ۱. ابتدا بسته پژوهشی را در ریشه مخزن resco-studio ادغام کنید؛ نسخه‌ها و فایل‌های قبلی را حذف نکنید. اگر تغییرات خارج از بسته داشتید، قبل از جایگزینی بررسی کنید. بسته بر اساس آخرین نسخه‌های محلی و اصلاحیه‌های قبلی ساخته شده است، نه HEAD آنلاین.

@@ -13,7 +13,7 @@ authors:
 affiliations:
   - name: 'Affiliation to be confirmed by the author before submission'
     index: 1
-date: 8 December 2026
+date: 9 December 2026
 bibliography: paper.bib
 ---
 
@@ -72,6 +72,6 @@ The software archive is published; rights review, human verification, evidence o
 
 # Version 2.0.4 offline stability extension
 
-The v2.0.4 runtime moves offline download orchestration from the service worker to the foreground page, with bounded parallelism, per-file retries and verified cache reuse. It retains the mathematical model modules and raw HiGHS 1.16.0 WASM bytes. On 9 December 2026 the owner reported acceptance on Microsoft Edge: the initial attempt reported two failed engine chunks; retry produced 139/139 verified resources. After network disconnection, the owner confirmed ordinary page reload, Facility Location optimization (260 CU, zero relative MIP gap), and browser restart with saved-project recovery and optimization. The browser build, OS build, and detailed final output logs were not supplied. These are owner-reported acceptance observations, not independent multi-browser verification. Portable tests are documented separately. Online preparation and live data services still require connectivity. The v2.0.2 DOI is historical; a version-specific v2.0.4 DOI is pending. No industrial or peer-review certification is inferred.
+The v2.0.4 runtime moves offline download orchestration from the service worker to the foreground page, with bounded parallelism, per-file retries and verified cache reuse. It retains the mathematical model modules and raw HiGHS 1.16.0 WASM bytes. On 9 December 2026 the owner reported acceptance on Microsoft Edge: the initial attempt reported two failed engine chunks; retry produced 139/139 verified resources. After network disconnection, the owner confirmed ordinary page reload, Facility Location optimization (260 CU, zero relative MIP gap), and browser restart with saved-project recovery and optimization. The browser build, OS build, and detailed final output logs were not supplied. These are owner-reported acceptance observations, not independent multi-browser verification. Portable tests are documented separately. Online preparation and live data services still require connectivity. The v2.0.2 DOI is historical; v2.0.4 was archived on 9 December 2026 at https://doi.org/10.5281/zenodo.25009899 [@hosseini_resco_204]. No industrial or peer-review certification is inferred.
 
 # References

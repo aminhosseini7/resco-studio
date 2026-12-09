@@ -1,10 +1,12 @@
-# RESCO Studio 2.0.4 — offline stability release preparation
+# RESCO Studio 2.0.4 — offline stability scientific release
 
-Browser-based research environment for renewable supply-chain design and chronological energy planning. The v2.0.2 release is archived in Zenodo (8 December 2026). This documentation update does not change the archived release or runtime and does not constitute an accepted paper.
+Browser-based research environment for renewable supply-chain design and chronological energy planning. The v2.0.4 release is archived in Zenodo (9 December 2026); v2.0.2 remains archived separately (8 December 2026). This documentation update does not change the archived release or runtime and does not constitute an accepted paper.
 
-Live recommended build: [RESCO Studio 2.0.4](https://amin-hosseini.ir/tools/resco/v2.0.4/). Owner-reported Edge acceptance on 9 December 2026 includes offline reload, benchmark solve, browser restart and project recovery after verifying 139/139 resources. [Evidence and limitations](publication/OFFLINE-ACCEPTANCE-2.0.4.md). The v2.0.4 archival DOI has not yet been issued. Historical [v2.0.2 demo](https://amin-hosseini.ir/tools/resco/launch-2.0.2.html). Selected owner-observed online examples passed; see [online acceptance evidence](publication/ONLINE-ACCEPTANCE-2.0.2.md). The demonstration remains separate from this proposed research repository.
+Live recommended build: [RESCO Studio 2.0.4](https://amin-hosseini.ir/tools/resco/v2.0.4/). Owner-reported Edge acceptance on 9 December 2026 includes offline reload, benchmark solve, browser restart and project recovery after verifying 139/139 resources. [Evidence and limitations](publication/OFFLINE-ACCEPTANCE-2.0.4.md). The v2.0.4 archival DOI is https://doi.org/10.5281/zenodo.25009899. Historical [v2.0.2 demo](https://amin-hosseini.ir/tools/resco/launch-2.0.2.html). Selected owner-observed online examples passed; see [online acceptance evidence](publication/ONLINE-ACCEPTANCE-2.0.2.md). The live demonstration remains separate from the research repository.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24982147.svg)](https://doi.org/10.5281/zenodo.24982147)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25009899.svg)](https://doi.org/10.5281/zenodo.25009899)
+
+**Current v2.0.4 DOI:** [10.5281/zenodo.25009899](https://doi.org/10.5281/zenodo.25009899) · [GitHub release v2.0.4](https://github.com/aminhosseini7/resco-studio/releases/tag/v2.0.4)
 
 **Historical v2.0.2 DOI:** [10.5281/zenodo.24982147](https://doi.org/10.5281/zenodo.24982147) · **All versions:** [10.5281/zenodo.24982146](https://doi.org/10.5281/zenodo.24982146) · [GitHub release](https://github.com/aminhosseini7/resco-studio/releases/tag/v2.0.2)
 
@@ -28,13 +30,13 @@ With Node.js 22 and Python 3, run `python verify.py` (Windows: `py verify.py`). 
 
 - [Mathematical validation addendum](mathematics/VALIDATION-ADDENDUM-1.5.3.md)
 - [Manuscript draft](paper/paper.md) (not submitted)
-- [Citation metadata](CITATION.cff) (v2.0.4, DOI pending)
+- [Citation metadata](CITATION.cff) (v2.0.4, published)
 - [Industrial validation protocol](industrial-validation/PROTOCOL.md) (no industrial validation completed)
 - [Persian release instructions](START-HERE-FA.md)
 
 ## Rights and release status
 
-The owner has approved the MIT license for original RESCO software code, as recorded in [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md). Third-party components, data, separate documentation and manuscripts are not blanket-relicensed. Preserve upstream license texts and source attributions. The archived v2.0.2 Zenodo record reports CC BY 4.0; it is not altered by this change. See [rights inventory](publication/RIGHTS-INVENTORY.md) and [v2.0.4 release checklist](publication/OWNER-REVIEW-2.0.4.md). The inherited `THIRD_PARTY_NOTICES` describes the historical vendor build; the current engine manifests and package checksums are included. External redistribution permissions and human manuscript review remain open. No new version DOI has been minted.
+The owner has approved the MIT license for original RESCO software code, as recorded in [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md). Third-party components, data, separate documentation and manuscripts are not blanket-relicensed. Preserve upstream license texts and source attributions. The archived v2.0.2 Zenodo record reports CC BY 4.0; it is not altered by this change. See [rights inventory](publication/RIGHTS-INVENTORY.md) and [v2.0.4 release checklist](publication/OWNER-REVIEW-2.0.4.md). The inherited `THIRD_PARTY_NOTICES` describes the historical vendor build; the current engine manifests and package checksums are included. External redistribution permissions and human manuscript review remain open. The v2.0.4 Zenodo record reports MIT; see LICENSE-SCOPE.md for exclusions. Version DOI: https://doi.org/10.5281/zenodo.25009899.
 
 ## 1.6.0
 [Research guide](tools/resco/documentation/RESEARCH-1.6.0.md) · [Persian report](REPORT-1.6.0-FA.md) · [External validation backlog](industrial-validation/SOURCE-REGISTER-1.6.0.md). The optional historical-weather endpoint is intended for non-commercial use; real API and browser verification remain open. Historical version status only.

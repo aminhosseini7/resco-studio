@@ -1,3 +1,5 @@
+> Historical pre-publication checklist/instructions retained below. Publication and DOI confirmed on 9 December 2026; see [current published status](PUBLISHED-STATUS-2.0.4.md). Do not recreate or move the published tag.
+
 # Zenodo metadata review — v2.0.4 (before publication)
 
 - Title: RESCO Studio — Renewable Energy Supply Chain Optimizer
