@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this software, cite the exact version and acknowledge the datasets. The v2.0.4 DOI is pending; see the repository for archival records."
+message: "If you use this software, cite the exact version and acknowledge the datasets. MIT applies to original software code; see LICENSE-SCOPE.md for exclusions. The v2.0.4 DOI is pending; see the repository for archival records."
 type: software
+license: MIT
 title: "RESCO Studio — Renewable Energy Supply Chain Optimizer"
 version: "2.0.4"
 authors:

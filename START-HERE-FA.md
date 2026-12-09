@@ -5,4 +5,4 @@
 
 [راهنمای انتشار مرحله‌به‌مرحله](publication/RELEASE-2.0.4-FA.md) | [آزمون آفلاین](publication/OFFLINE-ACCEPTANCE-2.0.4.md) | [راهنمای آفلاین](publication/OFFLINE-GUIDE-2.0.4.md)
 
-برای اجرا در محیط محلی python serve.py و نشانی http://127.0.0.1:8765/tools/resco/v2.0.4/ . برای آزمون‌ها Node 22 و Python و دستور python verify.py. مجوز نسخه جدید و DOI آن هنوز نهایی نشده‌اند.
+برای اجرا در محیط محلی python serve.py و نشانی http://127.0.0.1:8765/tools/resco/v2.0.4/ . برای آزمون‌ها Node 22 و Python و دستور python verify.py. مجوز MIT برای کد اختصاصی با تأیید مالک در LICENSE و LICENSE-SCOPE.md ثبت شده است. حقوق داده‌ها و اجزای ثالث و DOI نسخه جدید هنوز نیازمند بررسی یا صدور هستند.
